@@ -1,4 +1,244 @@
 {
+  "ADDRESS": "8201 CHURCH RD",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "November, 25 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 5,
+  "ESTPROJECTCOST": 20000.0000,
+  "APPLICATIONDESCRIPTION": "Installing 226 LF of 6'H Black Chain link and 116 LF 6'h white hemsdale."
+}
+{
+  "ADDRESS": "751-99 CLARK AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 28,
+  "APPLICATIONDATE": "October, 26 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 35,
+  "ESTPROJECTCOST": 5000.0000,
+  "APPLICATIONDESCRIPTION": "Illuminated channel letters and blade sign  on front of building"
+}
+{
+  "ADDRESS": "6702 VIRGINIA AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 8000.0000,
+  "APPLICATIONDESCRIPTION": "Ext Alt. Garage- Port Foundation Per Plans"
+}
+{
+  "ADDRESS": "6315 OLEATHA AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 16000.0000,
+  "APPLICATIONDESCRIPTION": "CONSTRUCT DETACHED CARPORT"
+}
+{
+  "ADDRESS": "5910 MINERVA AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 8000.0000,
+  "APPLICATIONDESCRIPTION": "INTERIOR ALTERATIONS"
+}
+{
+  "ADDRESS": "5470 CHRISTY AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "November, 25 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 5,
+  "ESTPROJECTCOST": 16000.0000,
+  "APPLICATIONDESCRIPTION": "Installing 147 LF of 6'H Mocha Walnut Hamilton"
+}
+{
+  "ADDRESS": "5434 WILSON AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 17 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 13,
+  "ESTPROJECTCOST": 40000.0000,
+  "APPLICATIONDESCRIPTION": "Installing a 7.04 roof mounted solar system, (1) Tesla Powerwall 3, and (N) 200amp breaker panel"
+}
+{
+  "ADDRESS": "5011-3 PERNOD AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "October, 27 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 34,
+  "ESTPROJECTCOST": 3000.0000,
+  "APPLICATIONDESCRIPTION": "Remove the existing rear concrete porch and replace it with a wooden structure using the same layout and dimensions."
+}
+{
+  "ADDRESS": "4337 LAFAYETTE AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 12000.0000,
+  "APPLICATIONDESCRIPTION": "CONSTRUCT DETACHED CARPORT"
+}
+{
+  "ADDRESS": "4331 HARTFORD ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "November, 20 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 10,
+  "ESTPROJECTCOST": 12000.0000,
+  "APPLICATIONDESCRIPTION": "Remove existing deck under existing roof - replace in exact location -"
+}
+{
+  "ADDRESS": "4306 NEBRASKA AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 11000.0000,
+  "APPLICATIONDESCRIPTION": "INT/EXT ALTERATIONS"
+}
+{
+  "ADDRESS": "4107 TOENGES AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "November, 25 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 5,
+  "ESTPROJECTCOST": 10000.0000,
+  "APPLICATIONDESCRIPTION": "4107-4101 Toenges. Remove existing chain-link and wood fencing around both properties. Approximately 150 linear feet. Supply and install approximately 150’ of 6’ tall wood privacy style fence including (2) 4’ gates and (2) 3’ gates.  Fence will be constructed of cedar 4x4 posts, 2x4 rails and cedar dog ear pickets.  All posts to be mounted in concrete piers."
+}
+{
+  "ADDRESS": "4101 TOENGES AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "November, 25 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 5,
+  "ESTPROJECTCOST": 10000.0000,
+  "APPLICATIONDESCRIPTION": "4107-4101 Toenges. Remove existing chain-link and wood fencing around both properties. Approximately 150 linear feet. Supply and install approximately 150’ of 6’ tall wood privacy style fence including (2) 4’ gates and (2) 3’ gates.  Fence will be constructed of cedar 4x4 posts, 2x4 rails and cedar dog ear pickets.  All posts to be mounted in concrete piers."
+}
+{
+  "ADDRESS": "3948-62 LACLEDE AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 28,
+  "APPLICATIONDATE": "October, 26 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 35,
+  "ESTPROJECTCOST": 9500.0000,
+  "APPLICATIONDESCRIPTION": "Proposed installation of one (1) set of non-illuminated, building-mounted dimensional logo signage for CI Select. The sign consists of 1-inch-thick fabricated aluminum letters with a black anodized finish, measuring approximately 114.17\" W × 24\" H (19.03 sq. ft.).<:<:The signage will be mechanically fastened to the existing brick veneer façade using mounting hardware suitable for brick installation. The sign will be positioned above the main entrance, centered within the designated signage area.<:<:Quantity: 1 set<:Sign Type: Wall-mounted dimensional letters<:Illumination: Non-illuminated<:Mounting Surface: Existing brick façade"
+}
+{
+  "ADDRESS": "3601-9 LINDELL BLVD",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "August, 21 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 101,
+  "ESTPROJECTCOST": 1.0000,
+  "APPLICATIONDESCRIPTION": "Addendum to permit AB586565-26"
+}
+{
+  "ADDRESS": "3430 JUNIATA ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 10000.0000,
+  "APPLICATIONDESCRIPTION": "CONSTRUCT REAR DECK"
+}
+{
+  "ADDRESS": "3411-7 S BROADWAY",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "November, 11 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 19,
+  "ESTPROJECTCOST": 2000.0000,
+  "APPLICATIONDESCRIPTION": "Replacement of existing stairs and landing at North Entry Door of Bldg 3-4 Docks at 1300 Cherokee Street."
+}
+{
+  "ADDRESS": "3004 MIAMI ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 10000.0000,
+  "APPLICATIONDESCRIPTION": "CONSTRUCT GARAGEPORT"
+}
+{
+  "ADDRESS": "2831-3 SHENANDOAH AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 16 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 14,
+  "ESTPROJECTCOST": 40000.0000,
+  "APPLICATIONDESCRIPTION": "Primary Bedroom and Bathroom Remodel"
+}
+{
+  "ADDRESS": "2825 MCNAIR AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "November, 06 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 24,
+  "ESTPROJECTCOST": 49000.0000,
+  "APPLICATIONDESCRIPTION": "Deck"
+}
+{
+  "ADDRESS": "2604 S COMPTON AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "November, 12 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 18,
+  "ESTPROJECTCOST": 16000.0000,
+  "APPLICATIONDESCRIPTION": "Remove existing two-story exterior wood deck and construct a replacement two-story wood deck at the existing three-unit residential property. Work to include structural framing, supports, decking, stairs, guards, and related components as shown on the submitted construction plans. No change to the existing number of dwelling units."
+}
+{
+  "ADDRESS": "2351 MARKET ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 35,
+  "APPLICATIONDATE": "November, 19 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 11,
+  "ESTPROJECTCOST": 2500.0000,
+  "APPLICATIONDESCRIPTION": "Alteration to existing fire alarm system"
+}
+{
+  "ADDRESS": "1916 ANNIE MALONE DR",
+  "PROJECTTYPE": "New Const.",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 5000.0000,
+  "APPLICATIONDESCRIPTION": "ADDENDUM TO BP-1933-26. Addendum #1 to the approved plans for the single family residence at 1916 Annie Malone Dr: structural corrections in response to the Building Division items of Nov 12 and 13, 2026 (stop work order). Sealed by Kaelo Architecture (architect of record) and DSK Structural Engineering (engineer of record): S.003 (11.18.2026), S.004 and A1.3 (11.19.2026)."
+}
+{
+  "ADDRESS": "1007-17 WASHINGTON AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 12 2026 00:00:00",
+  "ISSUEDATE": "November, 30 2026 00:00:00",
+  "DAYSTOISSUE": 18,
+  "ESTPROJECTCOST": 25000.0000,
+  "APPLICATIONDESCRIPTION": "INT ALT UNIT 609"
+}
+{
   "ADDRESS": "5117 WASHINGTON PL",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 22,
@@ -2572,11 +2812,11 @@
   "ADDRESS": "4223-9 W DR MARTIN LUTHER KING DR",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 01 2026 00:00:00",
+  "APPLICATIONDATE": "August, 27 2026 00:00:00",
   "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 33,
-  "ESTPROJECTCOST": 350000.0000,
-  "APPLICATIONDESCRIPTION": "PHASE 2 OF THIS PROJECT INVOLVES THE EXTERIOR AND INTERIOR RENOVATION OF THE BUILDING AT 4223 W DR. MARTIN LUTHER KING DRIVE. <:<:WHILE PHASE 1 INVOLVED STRUCTURAL REMEDIATION WORK ON THE OVERALL BUILDING, PHASE 2 INVOLVES THE WHITE BOXING OF THE OVERALL BUILDING, NEW STAIRWELLS, AN ELEVATOR, AND NEW DOORS AND WINDOWS.<:<:ON THE FIRST FLOOR, WORK CONSITS OF NEW ENTRANCES ON FRONT AND REAR SIDES OF THE BUILDINGS, A RECEPTION SPACE, PRIVATE PARKING GARAGE, NEW RESTROOMS, SPACE FOR A FUTURE MAKER SPACE, SPACE FOR FUTURE SHELL SPACE, AND SPACE FOR A FUTURE KITCHEN.<:<:ON THE SECOND FLOOR, WORK CONSISTS OF NEW OFFICE SPACE, NEW RESTROOMS, SPACE FOR FUTURE OFFICES, AND A CHAIR LIFT.<:<:Mechanical, electrical, and plumbing work to be done by design-build contractor. Design-build contractor will obtain their own permits."
+  "DAYSTOISSUE": 68,
+  "ESTPROJECTCOST": 150000.0000,
+  "APPLICATIONDESCRIPTION": "Addendum No. 1. Permit No. BP-2225-26"
 }
 {
   "ADDRESS": "4223-9 W DR MARTIN LUTHER KING DR",
@@ -2592,11 +2832,11 @@
   "ADDRESS": "4223-9 W DR MARTIN LUTHER KING DR",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "August, 27 2026 00:00:00",
+  "APPLICATIONDATE": "October, 01 2026 00:00:00",
   "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 68,
-  "ESTPROJECTCOST": 150000.0000,
-  "APPLICATIONDESCRIPTION": "Addendum No. 1. Permit No. BP-2225-26"
+  "DAYSTOISSUE": 33,
+  "ESTPROJECTCOST": 350000.0000,
+  "APPLICATIONDESCRIPTION": "PHASE 2 OF THIS PROJECT INVOLVES THE EXTERIOR AND INTERIOR RENOVATION OF THE BUILDING AT 4223 W DR. MARTIN LUTHER KING DRIVE. <:<:WHILE PHASE 1 INVOLVED STRUCTURAL REMEDIATION WORK ON THE OVERALL BUILDING, PHASE 2 INVOLVES THE WHITE BOXING OF THE OVERALL BUILDING, NEW STAIRWELLS, AN ELEVATOR, AND NEW DOORS AND WINDOWS.<:<:ON THE FIRST FLOOR, WORK CONSITS OF NEW ENTRANCES ON FRONT AND REAR SIDES OF THE BUILDINGS, A RECEPTION SPACE, PRIVATE PARKING GARAGE, NEW RESTROOMS, SPACE FOR A FUTURE MAKER SPACE, SPACE FOR FUTURE SHELL SPACE, AND SPACE FOR A FUTURE KITCHEN.<:<:ON THE SECOND FLOOR, WORK CONSISTS OF NEW OFFICE SPACE, NEW RESTROOMS, SPACE FOR FUTURE OFFICES, AND A CHAIR LIFT.<:<:Mechanical, electrical, and plumbing work to be done by design-build contractor. Design-build contractor will obtain their own permits."
 }
 {
   "ADDRESS": "3259 INDIANA AV",
@@ -2757,4 +2997,174 @@
   "DAYSTOISSUE": 5,
   "ESTPROJECTCOST": 1756.0200,
   "APPLICATIONDESCRIPTION": "Foundation Settlement Repair (Helical Pier)"
+}
+{
+  "ADDRESS": "6946 BANCROFT AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 38000.0000,
+  "APPLICATIONDESCRIPTION": "Crawlspace Structural Repair (Intellijacks)"
+}
+{
+  "ADDRESS": "5049 MILENTZ AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 18 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 13,
+  "ESTPROJECTCOST": 18000.0000,
+  "APPLICATIONDESCRIPTION": "Foundation Settlement Repair (Piers & Jacks)"
+}
+{
+  "ADDRESS": "501-15 N 7TH ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "October, 19 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 43,
+  "ESTPROJECTCOST": 55000.0000,
+  "APPLICATIONDESCRIPTION": "interior alteration/remodel of existing office space. Work will include new outlets on the 9th floor to support new furniture pods. work on the 11th floor will include construction of several walls to create lobby space outside an existing training room and mail room. work will also be done to add a second door to the training room and new power for some AV equipment.  minor lighting control work and HVAC will be completed. Associated sprinkler work will be submitted as a differed submittal by the fire suppression contractor."
+}
+{
+  "ADDRESS": "4976 SCHOLLMEYER AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "November, 18 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 13,
+  "ESTPROJECTCOST": 71000.0000,
+  "APPLICATIONDESCRIPTION": "General Contracting of a new 26’x30’ detached garage"
+}
+{
+  "ADDRESS": "4577 HOLLY AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 22000.0000,
+  "APPLICATIONDESCRIPTION": "Remove existing Spanish tile and underlayment on main dwelling.<:Install new solid OSB roof sheathing and GAF asphalt shingle system.<:Existing roof geometry to remain."
+}
+{
+  "ADDRESS": "4230 LOUISIANA AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 19 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 12,
+  "ESTPROJECTCOST": 60000.0000,
+  "APPLICATIONDESCRIPTION": "3 of the 4 units require smoke remediation and painting only.  The 4th unit (where the fire occurred) will be gutted and left in a safe condition in preparation for the sale of the property \"as is\".  Plumbing that was was stolen by vandals after the property became vacant will be replaced."
+}
+{
+  "ADDRESS": "4146 MIAMI ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 7000.0000,
+  "APPLICATIONDESCRIPTION": "Replace Front Porch Per Plans"
+}
+{
+  "ADDRESS": "4132 POTOMAC ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 150000.0000,
+  "APPLICATIONDESCRIPTION": "New Detached Garage and Carport New Single Story Rear Yard Addition"
+}
+{
+  "ADDRESS": "3927 CHILDRESS AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 2888.3500,
+  "APPLICATIONDESCRIPTION": "Installing 3 Lf of Wood fence and 1 LF of 42\" H Chain Link"
+}
+{
+  "ADDRESS": "3416 UTAH ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 24 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 7,
+  "ESTPROJECTCOST": 85000.0000,
+  "APPLICATIONDESCRIPTION": "Convert two family residence to single family"
+}
+{
+  "ADDRESS": "2719 WINNEBAGO ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 19 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 12,
+  "ESTPROJECTCOST": 65000.0000,
+  "APPLICATIONDESCRIPTION": "INT/ EXT ALT - REVISIONS  NEEDED"
+}
+{
+  "ADDRESS": "210 WOODBOURNE DR",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "May, 16 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 199,
+  "ESTPROJECTCOST": 16000.0000,
+  "APPLICATIONDESCRIPTION": "*Revised to remove solid roof - now designed as open air pergola<:<:Construct a new open-air wood pergola in the backyard, adjacent to the existing attached garage. The pergola will be used as a patio and outdoor living shade structure. It will consist of wood posts, beams, rafters, and open overhead framing. The structure will not include enclosed walls, a solid roof, vehicle storage, plumbing, or electrical work."
+}
+{
+  "ADDRESS": "1827 S COMPTON AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 18 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 13,
+  "ESTPROJECTCOST": 30000.0000,
+  "APPLICATIONDESCRIPTION": "Updating interior repair damage"
+}
+{
+  "ADDRESS": "1514-26 HODIAMONT AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 20,
+  "APPLICATIONDATE": "February, 06 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 298,
+  "ESTPROJECTCOST": 1500.0000,
+  "APPLICATIONDESCRIPTION": "INT ALT - (KITCHEN) PER PLANS"
+}
+{
+  "ADDRESS": "1450 BROCK ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 23000.0000,
+  "APPLICATIONDESCRIPTION": "Remove existing and build new deck on rear of home"
+}
+{
+  "ADDRESS": "1424-530 DR MARTIN LUTHER KING DR",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 0.0000,
+  "APPLICATIONDESCRIPTION": "40'x120' tent installed"
+}
+{
+  "ADDRESS": "1010 BITTNER ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 01 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 40000.0000,
+  "APPLICATIONDESCRIPTION": "INT/EXT ALTS"
 }
