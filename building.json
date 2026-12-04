@@ -809,16 +809,6 @@
   "APPLICATIONDESCRIPTION": "REPLACE DECK"
 }
 {
-  "ADDRESS": "4617-21 CHIPPEWA ST",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 28,
-  "APPLICATIONDATE": "November, 03 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 16,
-  "ESTPROJECTCOST": 9000.0000,
-  "APPLICATIONDESCRIPTION": "installing new channel letter sign using existing electrical access to connect the new signs."
-}
-{
   "ADDRESS": "4107-33 S GRAND BLVD",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
@@ -837,6 +827,16 @@
   "DAYSTOISSUE": 3,
   "ESTPROJECTCOST": 10000.0000,
   "APPLICATIONDESCRIPTION": "Replace existing fence with new wood fence"
+}
+{
+  "ADDRESS": "3720 N KINGSHIGHWAY BLVD",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 28,
+  "APPLICATIONDATE": "November, 03 2026 00:00:00",
+  "ISSUEDATE": "November, 19 2026 00:00:00",
+  "DAYSTOISSUE": 16,
+  "ESTPROJECTCOST": 9000.0000,
+  "APPLICATIONDESCRIPTION": "installing new channel letter sign using existing electrical access to connect the new signs."
 }
 {
   "ADDRESS": "3665 FILLMORE ST",
@@ -2812,16 +2812,6 @@
   "ADDRESS": "4223-9 W DR MARTIN LUTHER KING DR",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "August, 27 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 68,
-  "ESTPROJECTCOST": 150000.0000,
-  "APPLICATIONDESCRIPTION": "Addendum No. 1. Permit No. BP-2225-26"
-}
-{
-  "ADDRESS": "4223-9 W DR MARTIN LUTHER KING DR",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
   "APPLICATIONDATE": "October, 01 2026 00:00:00",
   "ISSUEDATE": "November, 03 2026 00:00:00",
   "DAYSTOISSUE": 33,
@@ -2837,6 +2827,16 @@
   "DAYSTOISSUE": 33,
   "ESTPROJECTCOST": 350000.0000,
   "APPLICATIONDESCRIPTION": "PHASE 2 OF THIS PROJECT INVOLVES THE EXTERIOR AND INTERIOR RENOVATION OF THE BUILDING AT 4223 W DR. MARTIN LUTHER KING DRIVE. <:<:WHILE PHASE 1 INVOLVED STRUCTURAL REMEDIATION WORK ON THE OVERALL BUILDING, PHASE 2 INVOLVES THE WHITE BOXING OF THE OVERALL BUILDING, NEW STAIRWELLS, AN ELEVATOR, AND NEW DOORS AND WINDOWS.<:<:ON THE FIRST FLOOR, WORK CONSITS OF NEW ENTRANCES ON FRONT AND REAR SIDES OF THE BUILDINGS, A RECEPTION SPACE, PRIVATE PARKING GARAGE, NEW RESTROOMS, SPACE FOR A FUTURE MAKER SPACE, SPACE FOR FUTURE SHELL SPACE, AND SPACE FOR A FUTURE KITCHEN.<:<:ON THE SECOND FLOOR, WORK CONSISTS OF NEW OFFICE SPACE, NEW RESTROOMS, SPACE FOR FUTURE OFFICES, AND A CHAIR LIFT.<:<:Mechanical, electrical, and plumbing work to be done by design-build contractor. Design-build contractor will obtain their own permits."
+}
+{
+  "ADDRESS": "4223-9 W DR MARTIN LUTHER KING DR",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "August, 27 2026 00:00:00",
+  "ISSUEDATE": "November, 03 2026 00:00:00",
+  "DAYSTOISSUE": 68,
+  "ESTPROJECTCOST": 150000.0000,
+  "APPLICATIONDESCRIPTION": "Addendum No. 1. Permit No. BP-2225-26"
 }
 {
   "ADDRESS": "3259 INDIANA AV",
@@ -2869,134 +2869,114 @@
   "APPLICATIONDESCRIPTION": "INT/EXT ALTERATIONS"
 }
 {
-  "ADDRESS": "9112 CHURCH RD",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 30 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 3,
-  "ESTPROJECTCOST": 5000.0000,
-  "APPLICATIONDESCRIPTION": "Installing Helical Piers to Stabilize the property"
+  "ADDRESS": "6239 WALSH ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 02 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 8000.0000,
+  "APPLICATIONDESCRIPTION": "Fence install"
 }
 {
-  "ADDRESS": "7173 WELLINGTON CT",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 02 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
+  "ADDRESS": "5414 S KINGSHIGHWAY BLVD",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 02 2026 00:00:00",
   "DAYSTOISSUE": 0,
   "ESTPROJECTCOST": 6000.0000,
-  "APPLICATIONDESCRIPTION": "REPLACE FRONT PORCH"
+  "APPLICATIONDESCRIPTION": "Interior Basement Finish Per Plans"
 }
 {
-  "ADDRESS": "700-30 CHESTNUT ST",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 28,
-  "APPLICATIONDATE": "October, 26 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 7,
-  "ESTPROJECTCOST": 9500.0000,
-  "APPLICATIONDESCRIPTION": "This project is comprised of 2 separate signs. (1) East Monument Sign that is 7.5\"(h)x21.5\"(w)x1/8\" tick Black Acrylic Panels with White  and Grey logo \"HOK\" and white vinyl that reads, \"a global design firm\"<:The second sign is a monument sign that is 31\"(h)x134\"(w)x3/8\" thick. This will be a fabricated aluminum pan signs (2) painted black."
-}
-{
-  "ADDRESS": "6333 FYLER AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 02 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 5000.0000,
-  "APPLICATIONDESCRIPTION": "FRAME OUT BED ROOM AND BATHROOM"
-}
-{
-  "ADDRESS": "4117 LOUIS ST",
+  "ADDRESS": "5203-5 SCHOLLMEYER AV",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "October, 02 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 31,
-  "ESTPROJECTCOST": 15000.0000,
-  "APPLICATIONDESCRIPTION": "installing 122 LF of 6' vinyl privacy fence with 2 gates"
+  "APPLICATIONDATE": "December, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 02 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 4000.0000,
+  "APPLICATIONDESCRIPTION": "INSTALL 6' VINYL FENCE"
 }
 {
-  "ADDRESS": "4030 ST LOUIS AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "October, 27 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 6,
-  "ESTPROJECTCOST": 0.0000,
-  "APPLICATIONDESCRIPTION": "The deck was already built before I purchased it. The previous owner did not obtain a permit for the deck. Baby Ray Webber(inspector) stated his supervisor instructed him to tell me to get a \"after work\" permit for the deck. There is NO work being completed on the deck. The intent is to have a \"permit on file\" \"per the supervisor\"."
-}
-{
-  "ADDRESS": "4016 FLORA PL",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "October, 28 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 5,
-  "ESTPROJECTCOST": 35000.0000,
-  "APPLICATIONDESCRIPTION": "New enclosed porch off back of the house"
-}
-{
-  "ADDRESS": "3917 RANDALL ST",
+  "ADDRESS": "5145-67 NATURAL BRIDGE AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 02 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 11000.0000,
-  "APPLICATIONDESCRIPTION": "Foundation settlement repair (Piering)"
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 02 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 500000.0000,
+  "APPLICATIONDESCRIPTION": "raising roof of main building"
 }
 {
-  "ADDRESS": "3820 REGAL PL",
+  "ADDRESS": "5036 BISCHOFF AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "November, 03 2026 00:00:00",
+  "ISSUEDATE": "December, 02 2026 00:00:00",
+  "DAYSTOISSUE": 29,
+  "ESTPROJECTCOST": 21000.0000,
+  "APPLICATIONDESCRIPTION": "Remove and replace existing deck under existing roof, also replace stairs, concrete, and retaining wall on front of home"
+}
+{
+  "ADDRESS": "4633 BESSIE AV",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "October, 29 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 4,
-  "ESTPROJECTCOST": 30000.0000,
-  "APPLICATIONDESCRIPTION": "Replacing six foot wooden privacy fence with six foot vinyl privacy fence in same location."
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 02 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 4000.0000,
+  "APPLICATIONDESCRIPTION": "Fence install"
 }
 {
-  "ADDRESS": "3443 WISCONSIN AV",
+  "ADDRESS": "3920-4040 DR MARTIN LUTHER KING DR",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 02 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 13000.0000,
-  "APPLICATIONDESCRIPTION": "REPLACE FRONT PORCH"
+  "STRUCTURETYPE": 35,
+  "APPLICATIONDATE": "November, 17 2026 00:00:00",
+  "ISSUEDATE": "December, 02 2026 00:00:00",
+  "DAYSTOISSUE": 15,
+  "ESTPROJECTCOST": 43000.0000,
+  "APPLICATIONDESCRIPTION": "Installing the new fire alarm system for the monarch project located at 3940 Dr. Martin Luther king drive"
 }
 {
-  "ADDRESS": "3321 PESTALOZZI ST",
+  "ADDRESS": "3621 BATES ST",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 02 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 8000.0000,
-  "APPLICATIONDESCRIPTION": "EXPAND BACK DECK"
+  "STRUCTURETYPE": 26,
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 02 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 43000.0000,
+  "APPLICATIONDESCRIPTION": "Install New Fire Sprinkler System per Plans for the new construction"
 }
 {
-  "ADDRESS": "2643 RUSSELL BLVD",
+  "ADDRESS": "3602-12 CONNECTICUT ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 02 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 50000.0000,
+  "APPLICATIONDESCRIPTION": "REPLACE BALCONIES"
+}
+{
+  "ADDRESS": "2012 LAFAYETTE AV",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 23,
-  "APPLICATIONDATE": "October, 26 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 7,
-  "ESTPROJECTCOST": 13000.0000,
-  "APPLICATIONDESCRIPTION": "2 car carport"
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 02 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 50000.0000,
+  "APPLICATIONDESCRIPTION": "Garage Build"
 }
 {
-  "ADDRESS": "1630 ORCHID AV",
+  "ADDRESS": "1332 CENTRAL AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 28 2026 00:00:00",
-  "ISSUEDATE": "November, 02 2026 00:00:00",
-  "DAYSTOISSUE": 5,
-  "ESTPROJECTCOST": 1756.0200,
-  "APPLICATIONDESCRIPTION": "Foundation Settlement Repair (Helical Pier)"
+  "APPLICATIONDATE": "December, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 02 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 30000.0000,
+  "APPLICATIONDESCRIPTION": "ECT/ INT RENOVATIOM"
 }
 {
   "ADDRESS": "6946 BANCROFT AV",
