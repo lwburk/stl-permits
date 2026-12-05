@@ -2519,354 +2519,234 @@
   "APPLICATIONDESCRIPTION": "New Fire Alarm System"
 }
 {
-  "ADDRESS": "932-4 RUSSELL BLVD",
+  "ADDRESS": "6941 DALE AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 1000.0000,
-  "APPLICATIONDESCRIPTION": "MASONRY REPAIR"
-}
-{
-  "ADDRESS": "801-35 CHOUTEAU AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 26,
-  "APPLICATIONDATE": "October, 30 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 5,
-  "ESTPROJECTCOST": 31000.0000,
-  "APPLICATIONDESCRIPTION": "REWORK EXISTING FIRE SPRINKLER SYSTEM PER PLANS"
-}
-{
-  "ADDRESS": "625 S SKINKER BLVD",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "April, 30 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 188,
-  "ESTPROJECTCOST": 35000.0000,
-  "APPLICATIONDESCRIPTION": "Renovate hall bathroom. New shower and fixtures, same basic footprint."
-}
-{
-  "ADDRESS": "601-11 EDWIN ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 22 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 13,
-  "ESTPROJECTCOST": 66000.0000,
-  "APPLICATIONDESCRIPTION": "Remove and replace steel column damaged by forklift."
-}
-{
-  "ADDRESS": "5811 GOENER AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 3000.0000,
-  "APPLICATIONDESCRIPTION": "EXT ALTS (CONSTRUCT PORCH ROOF)"
-}
-{
-  "ADDRESS": "5717 ENRIGHT AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 3000.0000,
-  "APPLICATIONDESCRIPTION": "EXT ALTERATIONS - REROOFING"
-}
-{
-  "ADDRESS": "5167-73 WATERMAN BLVD",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "July, 15 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 112,
-  "ESTPROJECTCOST": 25000.0000,
-  "APPLICATIONDESCRIPTION": "Replace 4 rooftop decks (5167 Deck, 5171 Deck, 458 Lake Deck and 460 Lake Deck.) All other work at this location, interior and roofing, are under existing permit PB-588620-25."
-}
-{
-  "ADDRESS": "5017 GRAVOIS AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "September, 24 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 41,
-  "ESTPROJECTCOST": 154000.0000,
-  "APPLICATIONDESCRIPTION": "New wall layout for dental office"
-}
-{
-  "ADDRESS": "4201 WESTMINSTER PL",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 7000.0000,
-  "APPLICATIONDESCRIPTION": "Install Aluminum Handrail Per Plans"
-}
-{
-  "ADDRESS": "4128-50 PAGE BLVD",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 03 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 64000.0000,
-  "APPLICATIONDESCRIPTION": "Tuckpointing - the interior<:parapet wall<:Set up scaffolding to ensure that our crew can safely<:access the designated area for grinding and<:tuckpointing the interior of the parapet wall, the price<:includes the lose bricks that needs to be re-lay.<:Utilize vacuum systems during the grinding process<:to maintain a dust-free environment for both our<:clients and contractors.<:Tuckpointing - South wall Set up scaffolding to ensure that our crew can safely<:access the designated area for grinding and<:tuckpointing the entire the sections that needs to be<:done. THE SECTIONS HIGHLIGHTED IN BLUE<:ARE ALREADY COMPLETED. Utilize vacuum<:systems during the grinding process to maintain a<:dust-free environment for both our clients and<:contractors.<:Stone Foundation Re-<:Grouting- South wall<:Hammerdrill and Tuckpointing stone section. Please<:note: we are not able to use vacuums for these<:sections while hammer drilling. While we do our best<:to tarp up the area and prevent dust, there is no<:guarantee it will be a dust-free environment.<:Tuckpointing - East wall Set up scaffolding to ensure that our crew can safely<:access the designated area for grinding and<:tuckpointing the entire back all. Utilize vacuum<:systems during the grinding process to maintain a<:dust-free environment for both our clients and<:contractors.<:Stone Foundation Re-<:Grouting- East wall<:Hammerdrill and Tuckpointing stone section. Please<:note: we are not able to use vacuums for these<:sections while hammer drilling. While we do our best<:to tarp up the area and prevent dust, there is no<:guarantee it will be a dust-free environment."
-}
-{
-  "ADDRESS": "4032 FLAD AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 70000.0000,
-  "APPLICATIONDESCRIPTION": "INT/EXT ALTERATIONS"
-}
-{
-  "ADDRESS": "3947 WINNEBAGO ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 26 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 9,
-  "ESTPROJECTCOST": 10000.0000,
-  "APPLICATIONDESCRIPTION": "Interior rehab, including plumbing, electrical, and mechanical"
-}
-{
-  "ADDRESS": "3930 WYOMING ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 29000.0000,
-  "APPLICATIONDESCRIPTION": "EXT ALTS (REAR DECK REPAIR-NEW PATIO COVER)"
-}
-{
-  "ADDRESS": "3345 LEMP AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 28,
-  "APPLICATIONDATE": "August, 13 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 83,
-  "ESTPROJECTCOST": 600.0000,
-  "APPLICATIONDESCRIPTION": "INSTALL 1 WALL SIGN (NON-ILLUM)"
-}
-{
-  "ADDRESS": "2925 MISSOURI AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 24000.0000,
-  "APPLICATIONDESCRIPTION": "Exterior Masonry Repair Per Plans"
-}
-{
-  "ADDRESS": "2602-8 PARK AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 03 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 10000.0000,
-  "APPLICATIONDESCRIPTION": "Demo existing deck and build new deck approximately 10'x20'."
-}
-{
-  "ADDRESS": "2201 STEPHEN AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 6000.0000,
-  "APPLICATIONDESCRIPTION": "Construct Rear Deck Per Plans"
-}
-{
-  "ADDRESS": "1912 ANNIE MALONE DR",
-  "PROJECTTYPE": "New Const.",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "September, 22 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 43,
-  "ESTPROJECTCOST": 388000.0000,
-  "APPLICATIONDESCRIPTION": "NEW CONSTRUCTION <:PER DAVE PRICE"
-}
-{
-  "ADDRESS": "1825 LAWRENCE ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 26000.0000,
-  "APPLICATIONDESCRIPTION": "INT ALT BATHROOM ADDITIONAL"
-}
-{
-  "ADDRESS": "1823 S 7TH ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 12 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 23,
-  "ESTPROJECTCOST": 50000.0000,
-  "APPLICATIONDESCRIPTION": "interior demo - demising wall to remain intact until lot consolidation completed"
-}
-{
-  "ADDRESS": "169 E GRAND BLVD",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 26,
-  "APPLICATIONDATE": "September, 28 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 37,
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 3,
   "ESTPROJECTCOST": 17000.0000,
-  "APPLICATIONDESCRIPTION": "Fire suppression system"
+  "APPLICATIONDESCRIPTION": "Furnish all labor and materials to adjust and re-set longitudinal beam installing three (3) helical piers.  Install five (5) steel piers"
 }
 {
-  "ADDRESS": "1200 ALLEN MARKET LA",
+  "ADDRESS": "5771 PERSHING AV",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 26,
-  "APPLICATIONDATE": "October, 09 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 26,
-  "ESTPROJECTCOST": 6000.0000,
-  "APPLICATIONDESCRIPTION": "Add and relocate fire sprinklers"
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 3,
+  "ESTPROJECTCOST": 3000.0000,
+  "APPLICATIONDESCRIPTION": "There was an older wooden deck that has been removed.  We are requesting to construct a new wooden deck, but smaller in size."
 }
 {
-  "ADDRESS": "1 CHECKERBOARD SQUARE",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "September, 14 2026 00:00:00",
-  "ISSUEDATE": "November, 04 2026 00:00:00",
-  "DAYSTOISSUE": 51,
-  "ESTPROJECTCOST": 1513000.0000,
-  "APPLICATIONDESCRIPTION": "Modifications and new work for the C Building elevator replacements LL to 6th floor."
-}
-{
-  "ADDRESS": "7116 TREMONT AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 03 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
+  "ADDRESS": "5595 BARTMER AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "December, 04 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
   "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 33000.0000,
-  "APPLICATIONDESCRIPTION": "REPLACE BACK DECK & ROOF"
+  "ESTPROJECTCOST": 8000.0000,
+  "APPLICATIONDESCRIPTION": "CONSTRUCT FRONT DECK ADDENDUM TO BP-865-26"
 }
 {
-  "ADDRESS": "6125 S GRAND BLVD",
+  "ADDRESS": "5331 BANCROFT AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 03 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 13000.0000,
+  "APPLICATIONDESCRIPTION": "Foundation Settlement Repair (piering)"
+}
+{
+  "ADDRESS": "4924 PERSHING PL",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "September, 30 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 65,
+  "ESTPROJECTCOST": 200000.0000,
+  "APPLICATIONDESCRIPTION": "2 STORY ADDITION"
+}
+{
+  "ADDRESS": "3909 JUNIATA ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 3,
+  "ESTPROJECTCOST": 6000.0000,
+  "APPLICATIONDESCRIPTION": "Remove existing tub, surround, and valve. Install new shower pan, shower valve, code approved Durock backer, and acrylic surround. Install battery powered interconnected smoke/C02 alarms as required by code."
+}
+{
+  "ADDRESS": "3906 CHIPPEWA ST",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 03 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "December, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 2,
+  "ESTPROJECTCOST": 8000.0000,
+  "APPLICATIONDESCRIPTION": "Repair to existing rear deck framing."
+}
+{
+  "ADDRESS": "3633 WILMINGTON AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 25 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 9,
+  "ESTPROJECTCOST": 7000.0000,
+  "APPLICATIONDESCRIPTION": "Install one new code-compliant basement egress casement window (IRC R310) in existing foundation wall: cut new opening with structural header per attached GHR standard plan set and structural calculations, new window well, sump pit and discharge. Remove sidewalk section adjacent to well and re-pour concrete to match. Single-family residence."
+}
+{
+  "ADDRESS": "3522 MAGNOLIA AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "November, 25 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 9,
+  "ESTPROJECTCOST": 13000.0000,
+  "APPLICATIONDESCRIPTION": "2 car carport"
+}
+{
+  "ADDRESS": "3320 MISSOURI AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "November, 25 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 9,
+  "ESTPROJECTCOST": 13000.0000,
+  "APPLICATIONDESCRIPTION": "2 car carport"
+}
+{
+  "ADDRESS": "2710 S GRAND BLVD",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 35,
+  "APPLICATIONDATE": "November, 06 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 28,
+  "ESTPROJECTCOST": 205000.0000,
+  "APPLICATIONDESCRIPTION": "Upgrading Fire Alarm System"
+}
+{
+  "ADDRESS": "1901 FOREST AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "December, 03 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 13000.0000,
+  "APPLICATIONDESCRIPTION": "2 car carport"
+}
+{
+  "ADDRESS": "1059 MCCAUSLAND AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 04 2026 00:00:00",
+  "ISSUEDATE": "December, 04 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 11000.0000,
+  "APPLICATIONDESCRIPTION": "Foundation Settlement Repair (Piering)"
+}
+{
+  "ADDRESS": "6524 LINDENWOOD PL",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 03 2026 00:00:00",
+  "ISSUEDATE": "December, 03 2026 00:00:00",
   "DAYSTOISSUE": 0,
   "ESTPROJECTCOST": 2000.0000,
-  "APPLICATIONDESCRIPTION": "REPLACE FENCE WITH 6' WOOD PRIVACY FENCE"
+  "APPLICATIONDESCRIPTION": "REPLACE STEPS ON BACK PORCH"
 }
 {
-  "ADDRESS": "6012-128 S BROADWAY",
+  "ADDRESS": "6201 WADE AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 03 2026 00:00:00",
+  "DAYSTOISSUE": 2,
+  "ESTPROJECTCOST": 12000.0000,
+  "APPLICATIONDESCRIPTION": "Install seven (7) 4\" engineered design soldier beams on the left-side foundation wall.  Install an interior sub-slab drainpipe system measuring approximately 36 total feet, with sump pump"
+}
+{
+  "ADDRESS": "5017-9 OLEATHA AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 25,
+  "APPLICATIONDATE": "December, 03 2026 00:00:00",
+  "ISSUEDATE": "December, 03 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 2000.0000,
+  "APPLICATIONDESCRIPTION": "INSTALL RETAINING WALL"
+}
+{
+  "ADDRESS": "500 S EWING AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 26,
+  "APPLICATIONDATE": "December, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 03 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 50000.0000,
+  "APPLICATIONDESCRIPTION": "add/relo 136 sprinkler heads"
+}
+{
+  "ADDRESS": "4472 PENROSE ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 03 2026 00:00:00",
+  "ISSUEDATE": "December, 03 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 50000.0000,
+  "APPLICATIONDESCRIPTION": "Interior/Exterior Alterations Per Plans"
+}
+{
+  "ADDRESS": "4107-33 S GRAND BLVD",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "October, 30 2026 00:00:00",
+  "ISSUEDATE": "December, 03 2026 00:00:00",
+  "DAYSTOISSUE": 34,
+  "ESTPROJECTCOST": 365000.0000,
+  "APPLICATIONDESCRIPTION": "Multiple roof replacements."
+}
+{
+  "ADDRESS": "3316 MISSOURI AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "November, 25 2026 00:00:00",
+  "ISSUEDATE": "December, 03 2026 00:00:00",
+  "DAYSTOISSUE": 8,
+  "ESTPROJECTCOST": 13000.0000,
+  "APPLICATIONDESCRIPTION": "2 car carport"
+}
+{
+  "ADDRESS": "3158 OHIO AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
   "APPLICATIONDATE": "October, 28 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 6,
-  "ESTPROJECTCOST": 4500000.0000,
-  "APPLICATIONDESCRIPTION": "Project consists of the removal of existing casting equipment and the installation of a new casting line. Construction will include new structural foundations for the equipment as well as the build of a new motor control center room to operate the new equipment."
+  "ISSUEDATE": "December, 03 2026 00:00:00",
+  "DAYSTOISSUE": 36,
+  "ESTPROJECTCOST": 20000.0000,
+  "APPLICATIONDESCRIPTION": "Includes reframing the interior, as well as constructing front and rear decks."
 }
 {
-  "ADDRESS": "5820 DEGIVERVILLE AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 02 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 19000.0000,
-  "APPLICATIONDESCRIPTION": "Tear off existing roof to decking. Replace any damaged decking as needed. Install synthetic underlayment, ice and water shield at eaves and valleys, drip edge, step and counter flashing as required. Install new architectural asphalt shingles per manufacturer specifications and local code."
-}
-{
-  "ADDRESS": "5424 BANCROFT AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 08 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 26,
-  "ESTPROJECTCOST": 40000.0000,
-  "APPLICATIONDESCRIPTION": "Outdoor Pergola, New driveway, Landscaping"
-}
-{
-  "ADDRESS": "4319-21 HARTFORD ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 03 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 85000.0000,
-  "APPLICATIONDESCRIPTION": "INTERIOR ALTERATIONS"
-}
-{
-  "ADDRESS": "4223-9 W DR MARTIN LUTHER KING DR",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 01 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 33,
-  "ESTPROJECTCOST": 150000.0000,
-  "APPLICATIONDESCRIPTION": "Addendum No. 2. Permit No. BP-2225-26"
-}
-{
-  "ADDRESS": "4223-9 W DR MARTIN LUTHER KING DR",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 01 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 33,
-  "ESTPROJECTCOST": 350000.0000,
-  "APPLICATIONDESCRIPTION": "PHASE 2 OF THIS PROJECT INVOLVES THE EXTERIOR AND INTERIOR RENOVATION OF THE BUILDING AT 4223 W DR. MARTIN LUTHER KING DRIVE. <:<:WHILE PHASE 1 INVOLVED STRUCTURAL REMEDIATION WORK ON THE OVERALL BUILDING, PHASE 2 INVOLVES THE WHITE BOXING OF THE OVERALL BUILDING, NEW STAIRWELLS, AN ELEVATOR, AND NEW DOORS AND WINDOWS.<:<:ON THE FIRST FLOOR, WORK CONSITS OF NEW ENTRANCES ON FRONT AND REAR SIDES OF THE BUILDINGS, A RECEPTION SPACE, PRIVATE PARKING GARAGE, NEW RESTROOMS, SPACE FOR A FUTURE MAKER SPACE, SPACE FOR FUTURE SHELL SPACE, AND SPACE FOR A FUTURE KITCHEN.<:<:ON THE SECOND FLOOR, WORK CONSISTS OF NEW OFFICE SPACE, NEW RESTROOMS, SPACE FOR FUTURE OFFICES, AND A CHAIR LIFT.<:<:Mechanical, electrical, and plumbing work to be done by design-build contractor. Design-build contractor will obtain their own permits."
-}
-{
-  "ADDRESS": "4223-9 W DR MARTIN LUTHER KING DR",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "August, 27 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 68,
-  "ESTPROJECTCOST": 150000.0000,
-  "APPLICATIONDESCRIPTION": "Addendum No. 1. Permit No. BP-2225-26"
-}
-{
-  "ADDRESS": "3259 INDIANA AV",
+  "ADDRESS": "2650 LAFAYETTE AV",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 23,
-  "APPLICATIONDATE": "November, 03 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 1000.0000,
-  "APPLICATIONDESCRIPTION": "CONSTRUCT GARAGEPORT"
+  "APPLICATIONDATE": "October, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 03 2026 00:00:00",
+  "DAYSTOISSUE": 62,
+  "ESTPROJECTCOST": 52000.0000,
+  "APPLICATIONDESCRIPTION": "Construct 2-Story Garage Per Plans"
 }
 {
-  "ADDRESS": "2630-2 S 13TH ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 03 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 2500.0000,
-  "APPLICATIONDESCRIPTION": "REPLACE STONE ON FRONT STEP"
-}
-{
-  "ADDRESS": "2206 WYOMING ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 22 2026 00:00:00",
-  "ISSUEDATE": "November, 03 2026 00:00:00",
-  "DAYSTOISSUE": 12,
-  "ESTPROJECTCOST": 150000.0000,
-  "APPLICATIONDESCRIPTION": "INT/EXT ALTERATIONS"
+  "ADDRESS": "100 S GARRISON AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "November, 25 2026 00:00:00",
+  "ISSUEDATE": "December, 03 2026 00:00:00",
+  "DAYSTOISSUE": 8,
+  "ESTPROJECTCOST": 50000.0000,
+  "APPLICATIONDESCRIPTION": "Work includes modifications to an existing HVAC equipment pad for installation of new mechanical equipment in preparation for associated electrical and mechanical connections. Also included is construction of a new fenced equipment enclosure, including gates and supporting foundations as required."
 }
 {
   "ADDRESS": "6239 WALSH ST",
