@@ -1529,7 +1529,7 @@
   "APPLICATIONDESCRIPTION": "EXT ALT RE BUILD REAR DECK"
 }
 {
-  "ADDRESS": "1401F LASALLE ST",
+  "ADDRESS": "1401 LASALLE ST",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 26,
   "APPLICATIONDATE": "November, 09 2026 00:00:00",
@@ -2169,6 +2169,396 @@
   "APPLICATIONDESCRIPTION": "New construction single family residential"
 }
 {
+  "ADDRESS": "6737 SCANLAN AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 6000.0000,
+  "APPLICATIONDESCRIPTION": "INSTALL 6' & 7' WOOD PRIVACY FENCE"
+}
+{
+  "ADDRESS": "6600 CLAYTON AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 38000.0000,
+  "APPLICATIONDESCRIPTION": "BUILD GARAGE"
+}
+{
+  "ADDRESS": "5727 WATERMAN BLVD",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 23 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 15,
+  "ESTPROJECTCOST": 34000.0000,
+  "APPLICATIONDESCRIPTION": "Bathroom Remodel including the Shower, Shower Door, and Wall Surround"
+}
+{
+  "ADDRESS": "5651 MAPLE AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 8000.0000,
+  "APPLICATIONDESCRIPTION": "BUILD NEW GARAGE"
+}
+{
+  "ADDRESS": "5531-3 CLEMENS AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 09 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 29,
+  "ESTPROJECTCOST": 10000.0000,
+  "APPLICATIONDESCRIPTION": "replace sister joist main beam replacement galvanized power post stabilize foundation had in floor Joyce hangers as well"
+}
+{
+  "ADDRESS": "5145-67 NATURAL BRIDGE AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 30000.0000,
+  "APPLICATIONDESCRIPTION": "installing chiller on roof of building"
+}
+{
+  "ADDRESS": "4969 GOODFELLOW BLVD",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "September, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 91,
+  "ESTPROJECTCOST": 1342000.0000,
+  "APPLICATIONDESCRIPTION": "PLEASE NOTE: THIS IN AN ADDENDUM TO ISSUED BP#AB586660-25. The scope of work is interior renovations of an existing gas station."
+}
+{
+  "ADDRESS": "4109 HAVEN ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 42000.0000,
+  "APPLICATIONDESCRIPTION": "BUILD GARAGE"
+}
+{
+  "ADDRESS": "4100-40 LACLEDE AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 7,
+  "ESTPROJECTCOST": 210000.0000,
+  "APPLICATIONDESCRIPTION": "Upper Roof Replacement: Approximately 23,570 sf: Remove existing curb, wall, and sheet metal flashings; scarify the existing modified bitumen roof membrane at 10-foot intervals. Install new white 115-mil fleeceback TPO membrane, fully adhered over the existing roof using low-rise insulation adhesive in accordance with manufacturer warranty requirements.<:<:Low Roof Replacement:  Approximately 2,930 sf:   Remove existing EPDM membrane in two low roof sections and install tapered insulation and coverboard over existing modified bitumen roofing to improve drainage and eliminate ponding. Includes new flashing, termination bars, counterflashing, parapet caps, and drip edge. Complete turnkey installation includes permits, debris removal, inspections, a 20-year manufacturer system warranty, and a 2-year workmanship warranty."
+}
+{
+  "ADDRESS": "4070 BLOW ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 1288.0000,
+  "APPLICATIONDESCRIPTION": "INSTALL HANDRAIL"
+}
+{
+  "ADDRESS": "3895 HOLLY HILLS AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 1500.0000,
+  "APPLICATIONDESCRIPTION": "Installing new wood privacy fence on correct line in rear yard."
+}
+{
+  "ADDRESS": "3402-16 UNION BLVD",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 15000.0000,
+  "APPLICATIONDESCRIPTION": "Installing 48LF of 6'H Black Aluminium Colonial and 70LF 6'H Black Chain Link."
+}
+{
+  "ADDRESS": "2915-9 CHIPPEWA ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 2500.0000,
+  "APPLICATIONDESCRIPTION": "INSTALL NEW 6' CHAIN LIKN FENCE"
+}
+{
+  "ADDRESS": "2907-11 CHIPPEWA ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 2500.0000,
+  "APPLICATIONDESCRIPTION": "INSTALL NEW 6' CHAIN LINK FENCE"
+}
+{
+  "ADDRESS": "2701 MARKET ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 26,
+  "APPLICATIONDATE": "November, 16 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 22,
+  "ESTPROJECTCOST": 709000.0000,
+  "APPLICATIONDESCRIPTION": "Fire Sprinkler Main Replacement"
+}
+{
+  "ADDRESS": "2315 SUBLETTE AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 6000.0000,
+  "APPLICATIONDESCRIPTION": "INSTALL 5' METAL FENCE"
+}
+{
+  "ADDRESS": "2300 LASALLE ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 1000.0000,
+  "APPLICATIONDESCRIPTION": "addendum to permit number 569345 add stair per plans"
+}
+{
+  "ADDRESS": "216 S KINGSHIGHWAY BLVD",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 12 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 26,
+  "ESTPROJECTCOST": 2000000.0000,
+  "APPLICATIONDESCRIPTION": "This is for the demolition scope of work associated with the Pharmacy & Non-Oncology Infusion Renovation space of the Center for Advanced Medicine. A separate permit will be submitted for the construction portion of this project."
+}
+{
+  "ADDRESS": "2144 ALLEN AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 23 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 15,
+  "ESTPROJECTCOST": 125000.0000,
+  "APPLICATIONDESCRIPTION": "REmove an interior stairwell, relocate two interior walls. Exterior flat work and garage foundations, build 1x 2 car garage with work pad and overhang."
+}
+{
+  "ADDRESS": "2103 E COLLEGE AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 08 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 150000.0000,
+  "APPLICATIONDESCRIPTION": "INT RENO"
+}
+{
+  "ADDRESS": "6641 OLEATHA AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "October, 23 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 45,
+  "ESTPROJECTCOST": 11000.0000,
+  "APPLICATIONDESCRIPTION": "3.49 KW Roof-mounted solar"
+}
+{
+  "ADDRESS": "5949 MINERVA AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "November, 20 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 17,
+  "ESTPROJECTCOST": 7000.0000,
+  "APPLICATIONDESCRIPTION": "I'll be building a deck to replace the old existing deck."
+}
+{
+  "ADDRESS": "5946 HILGARD PL",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 04 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 3,
+  "ESTPROJECTCOST": 9000.0000,
+  "APPLICATIONDESCRIPTION": "Opening up wall between Kitchen and Dining room"
+}
+{
+  "ADDRESS": "5410 LINDENWOOD AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 07 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 1000.0000,
+  "APPLICATIONDESCRIPTION": "INTERIOR ALTERATIONS FINISH BASEMENT"
+}
+{
+  "ADDRESS": "5226 GRAVOIS AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 03 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 4,
+  "ESTPROJECTCOST": 5000.0000,
+  "APPLICATIONDESCRIPTION": "Rebuild of the exterior Facade and fitting windows and door"
+}
+{
+  "ADDRESS": "4901-9 DELMAR BLVD",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 10 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 27,
+  "ESTPROJECTCOST": 3500000.0000,
+  "APPLICATIONDESCRIPTION": "The proposed scope of work is comprised of replacing all existing interior finishes, light fixtures and electrical devices, mechanical equipment, all plumbing fixtures, new interior unit entry doors and hardware, new interior doors and hardware, full interior paint and new unit signage with braille. Additionally, five percent (5%) of the dwelling units will be reconfigured to meet full ADA compliance, and two percent (2%) of the dwelling units will receive hearing & visually-impaired devices."
+}
+{
+  "ADDRESS": "4560-90 CHILDRENS PL",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 26,
+  "APPLICATIONDATE": "December, 03 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 4,
+  "ESTPROJECTCOST": 138000.0000,
+  "APPLICATIONDESCRIPTION": "Perform system modifications for renovations."
+}
+{
+  "ADDRESS": "4436 MIAMI ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "October, 13 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 55,
+  "ESTPROJECTCOST": 5000.0000,
+  "APPLICATIONDESCRIPTION": "Repair existing deck as needed"
+}
+{
+  "ADDRESS": "4401 COTTAGE AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 23 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 14,
+  "ESTPROJECTCOST": 65000.0000,
+  "APPLICATIONDESCRIPTION": "Stabilization of the brick walls, renovation of interior walls, updating of the interior layout."
+}
+{
+  "ADDRESS": "4358 MCPHERSON AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 04 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 3,
+  "ESTPROJECTCOST": 3802.2300,
+  "APPLICATIONDESCRIPTION": "Foundation repair - installing 1 new construction helical pier with steel support post in the basement"
+}
+{
+  "ADDRESS": "4300-16 DUNCAN AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 10 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 27,
+  "ESTPROJECTCOST": 300000.0000,
+  "APPLICATIONDESCRIPTION": "Refresh Architectural finishes in the main lobby and grand stairwell of the 4300 Building"
+}
+{
+  "ADDRESS": "4120 LINDELL BLVD",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 03 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 4,
+  "ESTPROJECTCOST": 5000.0000,
+  "APPLICATIONDESCRIPTION": "Remove and dispose of approximately 17 linear feet of existing fence/gates<:<:Install approximately 48 linear feet of 6' black chain link w/ black privacy slats and tension wire<:<:Fence Material: Chain Link<:Fence Style: Privacy <:Height: 6<:Color: Black<:Linear Footage of fence: 48<:Number of gates: 0 <:Gate sizes:<:All posts set in concrete"
+}
+{
+  "ADDRESS": "4024 PENROSE ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 07 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 9000.0000,
+  "APPLICATIONDESCRIPTION": "Construct/Install 6' H Wood Fence and 6'H Chain Link Fence Per Plans"
+}
+{
+  "ADDRESS": "3724 COMSTOCK DR",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 07 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 12000.0000,
+  "APPLICATIONDESCRIPTION": "INSTALL BASEMENT HALF BATH"
+}
+{
+  "ADDRESS": "3611 N UTAH PL",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 04 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 3,
+  "ESTPROJECTCOST": 18000.0000,
+  "APPLICATIONDESCRIPTION": "Foundation repair - installing 5 helical piers to the foundation (3 inside and 2 outside)"
+}
+{
+  "ADDRESS": "3003 INDIANA AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 07 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 1000.0000,
+  "APPLICATIONDESCRIPTION": "INSTALL REAR AND SIDE 6' WOOD PRIVACY FENCE <:ADDENDUM TO PERMIT bp-2899-26"
+}
+{
+  "ADDRESS": "1303 MACKAY PL",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "October, 30 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 38,
+  "ESTPROJECTCOST": 10000.0000,
+  "APPLICATIONDESCRIPTION": "new installation of adjoining carport"
+}
+{
+  "ADDRESS": "1301 MACKAY PL",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 23,
+  "APPLICATIONDATE": "October, 30 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 38,
+  "ESTPROJECTCOST": 10000.0000,
+  "APPLICATIONDESCRIPTION": "installation of new adjoining carport"
+}
+{
+  "ADDRESS": "13 WESTMORELAND PL",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 07 2026 00:00:00",
+  "ISSUEDATE": "December, 07 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 41000.0000,
+  "APPLICATIONDESCRIPTION": "INTERIOR ALTERATIONS"
+}
+{
   "ADDRESS": "6941 DALE AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
@@ -2659,7 +3049,7 @@
   "APPLICATIONDESCRIPTION": "Remove existing and build new deck on rear of home"
 }
 {
-  "ADDRESS": "1424-530 DR MARTIN LUTHER KING DR",
+  "ADDRESS": "1433 DELMAR BLVD",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 34,
   "APPLICATIONDATE": "November, 30 2026 00:00:00",
