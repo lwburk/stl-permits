@@ -1959,214 +1959,94 @@
   "APPLICATIONDESCRIPTION": "Install 100 – 600W solar panels w/ microinverters, 1 – 125A 480V panelboard and 1 – 100A disconnect."
 }
 {
-  "ADDRESS": "904 S 14TH ST",
+  "ADDRESS": "6993 HILLSLAND AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 5,
-  "ESTPROJECTCOST": 345000.0000,
-  "APPLICATIONDESCRIPTION": "removal of the existing roof and installation of a new roof system. New roof system shall consist of insulation meeting R30 codes and TPO roof membrane, fully inspected and warrantied by roof system manufacturer"
-}
-{
-  "ADDRESS": "6457-9 CHIPPEWA ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 06 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 3,
-  "ESTPROJECTCOST": 15000.0000,
-  "APPLICATIONDESCRIPTION": "Demo of Interior Space to prepare for New construction"
-}
-{
-  "ADDRESS": "6229 FAUQUIER DR",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 09 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
+  "APPLICATIONDATE": "December, 09 2026 00:00:00",
+  "ISSUEDATE": "December, 09 2026 00:00:00",
   "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 85000.0000,
-  "APPLICATIONDESCRIPTION": "CONSTRUCT SUN ROOM STORM DAMAGE"
+  "ESTPROJECTCOST": 20000.0000,
+  "APPLICATIONDESCRIPTION": "INT ALT- FINISH BASEMENT"
 }
 {
-  "ADDRESS": "5855 DEVONSHIRE AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 28,
-  "APPLICATIONDATE": "October, 19 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 21,
-  "ESTPROJECTCOST": 4000.0000,
-  "APPLICATIONDESCRIPTION": "Channel letter"
-}
-{
-  "ADDRESS": "560 EILER ST",
+  "ADDRESS": "6742 OLEATHA AV",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 09 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 1000.0000,
-  "APPLICATIONDESCRIPTION": "Rear Deck Repair Per Plans"
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 09 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 26000.0000,
+  "APPLICATIONDESCRIPTION": "Replacement of current porch in disrepair and will replace with larger porch that is handicap accessible for aging in place."
 }
 {
-  "ADDRESS": "5316-20 PERSHING AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 19 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 21,
-  "ESTPROJECTCOST": 4000.0000,
-  "APPLICATIONDESCRIPTION": "We are replacing 3 windows in the apt building for unit #312. These 3 windows will be replaced with star-rated, energy efficient, white vinyl windows"
-}
-{
-  "ADDRESS": "4646 S GRAND BLVD",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 09 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 1000.0000,
-  "APPLICATIONDESCRIPTION": "INTERIOR ALTERATIONS"
-}
-{
-  "ADDRESS": "4625 WESTMINSTER PL",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 09 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 15000.0000,
-  "APPLICATIONDESCRIPTION": "INT ALT BATHROOM REMODEL"
-}
-{
-  "ADDRESS": "4500-12 HAMPTON AV",
+  "ADDRESS": "601 CLARK AV",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 28,
-  "APPLICATIONDATE": "October, 19 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 21,
-  "ESTPROJECTCOST": 9000.0000,
-  "APPLICATIONDESCRIPTION": "4 Channel Letter Signs"
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 07 2026 00:00:00",
+  "ISSUEDATE": "December, 09 2026 00:00:00",
+  "DAYSTOISSUE": 2,
+  "ESTPROJECTCOST": 0.0000,
+  "APPLICATIONDESCRIPTION": "2 40'x100' tents setup at Ballpark Village for 12 Bars of Charity Event"
 }
 {
-  "ADDRESS": "4300-16 DUNCAN AV",
+  "ADDRESS": "3914 MCDONALD AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 09 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
+  "APPLICATIONDATE": "December, 09 2026 00:00:00",
+  "ISSUEDATE": "December, 09 2026 00:00:00",
   "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 1871000.0000,
-  "APPLICATIONDESCRIPTION": "INTERIOR  ALTERATIONS"
+  "ESTPROJECTCOST": 26000.0000,
+  "APPLICATIONDESCRIPTION": "Remove and replace TPO roof per insurance claim. Roof Install is already complete. I can provide details photos of the work. We didn't realize a permit was required for all flat roofs."
 }
 {
-  "ADDRESS": "4250 W EVANS AV",
+  "ADDRESS": "2016 N 9TH ST",
   "PROJECTTYPE": "New Const.",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 06 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 34,
-  "ESTPROJECTCOST": 280000.0000,
-  "APPLICATIONDESCRIPTION": "New construction single family"
-}
-{
-  "ADDRESS": "4222 W EVANS AV",
-  "PROJECTTYPE": "New Const.",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 06 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 34,
-  "ESTPROJECTCOST": 280000.0000,
-  "APPLICATIONDESCRIPTION": "New construction single family"
-}
-{
-  "ADDRESS": "4201 MCREE AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "August, 24 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 77,
-  "ESTPROJECTCOST": 50000.0000,
-  "APPLICATIONDESCRIPTION": "interior alterations only, except landscaping. Limited selective demolition and interior fit out for a single tenant office user on 2 floors."
-}
-{
-  "ADDRESS": "2857-9 TEXAS AV",
-  "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
   "APPLICATIONDATE": "November, 06 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 3,
-  "ESTPROJECTCOST": 47000.0000,
-  "APPLICATIONDESCRIPTION": "Foundation Settlement Repair (Piering)"
+  "ISSUEDATE": "December, 09 2026 00:00:00",
+  "DAYSTOISSUE": 33,
+  "ESTPROJECTCOST": 85000.0000,
+  "APPLICATIONDESCRIPTION": "Install a pre-engineered metal building on an existing open lot with existing slab."
 }
 {
-  "ADDRESS": "2718 INDIANA AV",
+  "ADDRESS": "1355 FAIRMOUNT CT",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 23,
-  "APPLICATIONDATE": "November, 09 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 09 2026 00:00:00",
+  "ISSUEDATE": "December, 09 2026 00:00:00",
   "DAYSTOISSUE": 0,
   "ESTPROJECTCOST": 5000.0000,
-  "APPLICATIONDESCRIPTION": "GARAGE REPAIR"
+  "APPLICATIONDESCRIPTION": "Installing 50 LF of 6'H White Vinyl Hamilton"
 }
 {
-  "ADDRESS": "2509 S 9TH ST",
+  "ADDRESS": "1231-45 S 8TH ST",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 09 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 09 2026 00:00:00",
+  "ISSUEDATE": "December, 09 2026 00:00:00",
   "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 8000.0000,
-  "APPLICATIONDESCRIPTION": "CONSTRUCT REAR 2ND FL DECK"
+  "ESTPROJECTCOST": 0.0000,
+  "APPLICATIONDESCRIPTION": "TENT"
 }
 {
-  "ADDRESS": "2334 MENARD ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 09 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 31000.0000,
-  "APPLICATIONDESCRIPTION": "INT ALTERATIONS (FINISH BASEMENT)"
-}
-{
-  "ADDRESS": "169 E GRAND BLVD",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 26 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 14,
-  "ESTPROJECTCOST": 300000.0000,
-  "APPLICATIONDESCRIPTION": "New platen washer equipment being installed, tear out CMU wall for removal of equipment and rebuild CMU wall."
-}
-{
-  "ADDRESS": "1605 MISSOURI AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 5,
-  "ESTPROJECTCOST": 78000.0000,
-  "APPLICATIONDESCRIPTION": "Remove and replace the designated existing asphalt-shingle roofing with GAF Slateline Designer Shingles in Antique Slate, including WeatherBlocker starter, Tiger Paw underlayment, StormGuard leak barrier and TimberTex hip and ridge caps.<:<:Install copper valley, step and roof-to-wall flashing and a custom copper chimney back-pan. Retain and integrate serviceable existing copper counterflashing. Install aluminum drip edge and gutter apron, and renew the designated small low-slope section with the GAF Liberty roofing system.<:<:Include six proposed dome vents and three plumbing pipe boots, with locations and finishes submitted for historic review. Reflash the existing VELUX skylight while retaining the unit and existing opening.<:<:Retain existing slate-covered areas, roof lines, slopes and dormer configuration. Inspect exposed decking and repair deteriorated areas as needed. Include debris removal and cleanup. Gutter, downspout and fascia replacement are excluded."
-}
-{
-  "ADDRESS": "1316 RUTGER ST",
+  "ADDRESS": "1114 S 18TH ST",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 23,
-  "APPLICATIONDATE": "October, 01 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 39,
-  "ESTPROJECTCOST": 25000.0000,
-  "APPLICATIONDESCRIPTION": "New construction garage, house under permit # BP-589238"
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 09 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 5000.0000,
+  "APPLICATIONDESCRIPTION": "Fence install"
 }
 {
-  "ADDRESS": "1205 PARK AV",
-  "PROJECTTYPE": "New Const.",
+  "ADDRESS": "1 FOUNDRY WAY",
+  "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 01 2026 00:00:00",
-  "ISSUEDATE": "November, 09 2026 00:00:00",
-  "DAYSTOISSUE": 39,
-  "ESTPROJECTCOST": 300000.0000,
-  "APPLICATIONDESCRIPTION": "New construction single family residential"
+  "APPLICATIONDATE": "November, 18 2026 00:00:00",
+  "ISSUEDATE": "December, 09 2026 00:00:00",
+  "DAYSTOISSUE": 21,
+  "ESTPROJECTCOST": 1199000.0000,
+  "APPLICATIONDESCRIPTION": "New health clinic within an existing vacant suite to include waiting room, registration, exam rooms, offices, employee break room, and support areas. Modification to the existing storefront system to include new storefront doors."
 }
 {
   "ADDRESS": "6737 SCANLAN AV",
