@@ -1759,204 +1759,94 @@
   "APPLICATIONDESCRIPTION": "Repair/replace current balcony"
 }
 {
-  "ADDRESS": "6527 MICHIGAN AV",
+  "ADDRESS": "5709 WALSH ST",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 10 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 1000.0000,
-  "APPLICATIONDESCRIPTION": "INSTALL NEW POST IN BASEMENT"
+  "APPLICATIONDATE": "December, 01 2026 00:00:00",
+  "ISSUEDATE": "December, 10 2026 00:00:00",
+  "DAYSTOISSUE": 9,
+  "ESTPROJECTCOST": 9000.0000,
+  "APPLICATIONDESCRIPTION": "Basement : Rough in pvc plumbing to accommodate a Shower and toilet.  Replace old cast iron waste and plumbing under concrete floor.  Frame around shower and toilet.  Remove old plumbing to slop sink, upgrade to new plumbing at slop sink.  Slop sink will sit outside the door of the new bathroom.   <:Edit / Revision.... The initial plan called for Foam Backer Board behind the glue up shower surround.... This will no longer be used.  I would like to propose a cement fiber backer board?"
 }
 {
-  "ADDRESS": "5355 MAGNOLIA AV",
+  "ADDRESS": "5224 TAMM AV",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 10 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 2500.0000,
-  "APPLICATIONDESCRIPTION": "ADDENDUM TO PERMIT BP-2582-26"
+  "APPLICATIONDATE": "November, 23 2026 00:00:00",
+  "ISSUEDATE": "December, 10 2026 00:00:00",
+  "DAYSTOISSUE": 17,
+  "ESTPROJECTCOST": 38000.0000,
+  "APPLICATIONDESCRIPTION": "Remove and dispose of 77 linear feet of existing fence<:<:Install small section of 6' fence and gate in between house and neighbor garage<:<:-Posts surface mounted<:<:Install 10 linear feet of 6' cedar privacy fence in front left<:<:Install approximately 34 linear feet of four rail black aluminum fence<:<:-Install one 22' wide double drive gate<:<:Install approximately 110 linear feet of 6' Greenwood fence<:<:-Will need to surface mount posts on driveway side<:<:-Install one 4’ wide gate on the walkway<:<:All posts set in concrete"
 }
 {
-  "ADDRESS": "4909-19 LACLEDE AV",
+  "ADDRESS": "4532 TOWER GROVE PL",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 16 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 25,
-  "ESTPROJECTCOST": 73000.0000,
-  "APPLICATIONDESCRIPTION": "Kitchen Remodel"
+  "APPLICATIONDATE": "November, 30 2026 00:00:00",
+  "ISSUEDATE": "December, 10 2026 00:00:00",
+  "DAYSTOISSUE": 10,
+  "ESTPROJECTCOST": 60000.0000,
+  "APPLICATIONDESCRIPTION": "Framing a functional play area, workout space, and organized storage, including improved sound insulation, stairway finishing, and a bathroom in an unfinished area of the basement."
 }
 {
-  "ADDRESS": "4901 BARNES JEWISH HOSPITAL PLZ",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 26,
-  "APPLICATIONDATE": "October, 16 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 25,
-  "ESTPROJECTCOST": 486000.0000,
-  "APPLICATIONDESCRIPTION": "WUSM McMillian Hospital Renovation"
-}
-{
-  "ADDRESS": "4444 WESTMINSTER PL",
+  "ADDRESS": "4326 HAVEN ST",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "October, 23 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 18,
-  "ESTPROJECTCOST": 5000.0000,
-  "APPLICATIONDESCRIPTION": "Installing a 8'H Cedar Shadowbox & 6'H Cedar Shadowbox"
+  "APPLICATIONDATE": "September, 30 2026 00:00:00",
+  "ISSUEDATE": "December, 10 2026 00:00:00",
+  "DAYSTOISSUE": 71,
+  "ESTPROJECTCOST": 7000.0000,
+  "APPLICATIONDESCRIPTION": "Retaining wall fence 6' Cedar tone pressure-treated dog-ear privacy fence Furnish and install 77 linear feet of 6' cedar tone pressure-treated dog-ear privacy fence.<:Includes line posts set in concrete at 8' on center, 2 corner posts, and 4 end/gate posts, all set in<:concrete. Gates: 2 × Walk Gate 4 ft. All work performed to GreenScape STL standards;<:materials: Pressure-treated.<:$3,324.50<:Side Yard Existing Fence 6' Cedar Tone pressure-treated dog-ear privacy fence Furnish and install 72 linear feet of 6' Cedar Tone pressure-treated dog-ear privacy fence.<:Includes line posts set in concrete at 8' on center, 2 corner posts, and 2 end/gate posts, all set in<:concrete. All work performed to GreenScape STL standards; materials:<:Pressure-treated.Includes removal"
 }
 {
-  "ADDRESS": "3931-3 KEOKUK ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 10 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 1200.0000,
-  "APPLICATIONDESCRIPTION": "ADDENDUM TO PERMIT AB-58728"
-}
-{
-  "ADDRESS": "3875 JUNIATA ST",
+  "ADDRESS": "3950-2 CHIPPEWA ST",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 05 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 5,
-  "ESTPROJECTCOST": 24000.0000,
-  "APPLICATIONDESCRIPTION": "Demo existing decks and build new of same design."
+  "APPLICATIONDATE": "December, 10 2026 00:00:00",
+  "ISSUEDATE": "December, 10 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 6000.0000,
+  "APPLICATIONDESCRIPTION": "REBUILD BACK DECKS"
 }
 {
-  "ADDRESS": "3862 ITASKA ST",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 09 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 25000.0000,
-  "APPLICATIONDESCRIPTION": "VERIZON COLLOCATION PLAN"
-}
-{
-  "ADDRESS": "3806 FLAD AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 05 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 5,
-  "ESTPROJECTCOST": 8000.0000,
-  "APPLICATIONDESCRIPTION": "Fence install"
-}
-{
-  "ADDRESS": "3327 KLEIN ST",
+  "ADDRESS": "2839-41 OHIO AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 06 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 4,
-  "ESTPROJECTCOST": 11000.0000,
-  "APPLICATIONDESCRIPTION": "Installing 7/16 sheathing per sq."
+  "APPLICATIONDATE": "November, 27 2026 00:00:00",
+  "ISSUEDATE": "December, 10 2026 00:00:00",
+  "DAYSTOISSUE": 13,
+  "ESTPROJECTCOST": 90000.0000,
+  "APPLICATIONDESCRIPTION": "Give Project to Dave Price - building a firewall"
 }
 {
-  "ADDRESS": "3317 BENDICK AV",
+  "ADDRESS": "2727 N KINGSHIGHWAY BLVD",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 05 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 5,
-  "ESTPROJECTCOST": 9000.0000,
-  "APPLICATIONDESCRIPTION": "SARA AND JOHN RODEN<:<:REMOVE EXISTING CHAIN LINK FENCE AND POSTS<:- CUT FENCE ON CONCRETE WALL AND REMOVE<:- POSTS ARE FILLED WITH CONCRETE <:- APX 70 LINEAR FEET<:<:Fence Material: ATHENS by FORTRESS<:Fence Style: 3 RAIL - FLUSH TOP AND BOTTOM<:Height: 48\"<:Color: BLACK<:Linear Footage of fence: APX 83 LINEAR FEET<:Number of gates: 4 TOTAL<:<:ARCHED - 4' WIDE<:ARCHED - 4' WIDE<:FLAT TOP - 4' WIDE<:FLAT TOP - CUSTOM WIDTH - NEXT TO GARAGE NEAR ALLEY<:<:PLATED POSTS ANCHORED TO CONCRETE:<:END POSTS: 4<:LINE POSTS: 3<:GATE END POSTS: 2<:BLANK/ LATCH POSTS: 2<:4\" X 4\" PLATE - ANCHORED TO CONCRETE WITH STAINLESS HARDWARE<:<:- GATES INCLUDE VIPER X1 LOCKABLE LATCHES ALL KEYED ALIKE<:- GATES INCLUDE SELF CLOSING HINGES<:<:All OTHER posts set in concrete - 30\" FOOTING PER ST LOUIS CITY"
+  "STRUCTURETYPE": 28,
+  "APPLICATIONDATE": "November, 19 2026 00:00:00",
+  "ISSUEDATE": "December, 10 2026 00:00:00",
+  "DAYSTOISSUE": 21,
+  "ESTPROJECTCOST": 2932.0000,
+  "APPLICATIONDESCRIPTION": "Exterior signage"
 }
 {
-  "ADDRESS": "3206 BYRON PL",
+  "ADDRESS": "2131-3 STANSBURY ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 10 2026 00:00:00",
+  "ISSUEDATE": "December, 10 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 45000.0000,
+  "APPLICATIONDESCRIPTION": "INT/EXT"
+}
+{
+  "ADDRESS": "2-10 N EUCLID AV",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 02 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
+  "STRUCTURETYPE": 28,
+  "APPLICATIONDATE": "December, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 10 2026 00:00:00",
   "DAYSTOISSUE": 8,
-  "ESTPROJECTCOST": 9000.0000,
-  "APPLICATIONDESCRIPTION": "Installing 167 LF of 4'H Stockade fence"
-}
-{
-  "ADDRESS": "3150 NEBRASKA AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 29 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 12,
-  "ESTPROJECTCOST": 17000.0000,
-  "APPLICATIONDESCRIPTION": "remove and rebuild deck"
-}
-{
-  "ADDRESS": "3148 LONGFELLOW BLVD",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 05 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 5,
-  "ESTPROJECTCOST": 5000.0000,
-  "APPLICATIONDESCRIPTION": "Remove existing fence and install 19' plus 1-7' wide gate and 1-3.5' wide gate of 6' tall - 3 rail aluminum fence at side of house"
-}
-{
-  "ADDRESS": "2718 59TH ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 10 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 13000.0000,
-  "APPLICATIONDESCRIPTION": "Tear out and replace existing driveway (38’x9’x4”) (41’x10’x4”), public walk (4’x10’x6”), and approach (5’x10’x6”)"
-}
-{
-  "ADDRESS": "2717 WATSON RD",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 10 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 11000.0000,
-  "APPLICATIONDESCRIPTION": "Install 6' privacy fence with 2 gates"
-}
-{
-  "ADDRESS": "1735 GRAPE AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 6,
-  "ESTPROJECTCOST": 4000.0000,
-  "APPLICATIONDESCRIPTION": "Installing a back porch off the side of the house."
-}
-{
-  "ADDRESS": "169 E GRAND BLVD",
-  "PROJECTTYPE": "New Const.",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 10 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 500000.0000,
-  "APPLICATIONDESCRIPTION": "Fabricate duct supports from the existing BLD steel to support the duct work."
-}
-{
-  "ADDRESS": "101 BUCHANAN ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 04 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 6,
-  "ESTPROJECTCOST": 80000.0000,
-  "APPLICATIONDESCRIPTION": "Replace roofing - on the dome roof (houses the salt)."
-}
-{
-  "ADDRESS": "1-199 N KINGSHIGHWAY BLVD",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 06 2026 00:00:00",
-  "ISSUEDATE": "November, 10 2026 00:00:00",
-  "DAYSTOISSUE": 4,
-  "ESTPROJECTCOST": 250000.0000,
-  "APPLICATIONDESCRIPTION": "Install 100 – 600W solar panels w/ microinverters, 1 – 125A 480V panelboard and 1 – 100A disconnect."
+  "ESTPROJECTCOST": 3000.0000,
+  "APPLICATIONDESCRIPTION": "Recover awning with graphics"
 }
 {
   "ADDRESS": "6993 HILLSLAND AV",
@@ -1997,6 +1887,16 @@
   "DAYSTOISSUE": 0,
   "ESTPROJECTCOST": 26000.0000,
   "APPLICATIONDESCRIPTION": "Remove and replace TPO roof per insurance claim. Roof Install is already complete. I can provide details photos of the work. We didn't realize a permit was required for all flat roofs."
+}
+{
+  "ADDRESS": "3443 INDIANA AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 09 2026 00:00:00",
+  "DAYSTOISSUE": 7,
+  "ESTPROJECTCOST": 6000.0000,
+  "APPLICATIONDESCRIPTION": "1. Installation of new cabinets in kitchen. <:2. Installation of new trim around windows and doors in kitchen. <:3. Installation of a soffit around new plumbing work. <:4. Installation of new drywall where necessary."
 }
 {
   "ADDRESS": "2016 N 9TH ST",
