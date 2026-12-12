@@ -959,7 +959,7 @@
   "APPLICATIONDESCRIPTION": "INSTALL 6' ALUM FENCE"
 }
 {
-  "ADDRESS": "545R S EWING AV",
+  "ADDRESS": "543 S EWING AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
   "APPLICATIONDATE": "November, 10 2026 00:00:00",
@@ -1279,7 +1279,7 @@
   "APPLICATIONDESCRIPTION": "Deck Repair Per Plans"
 }
 {
-  "ADDRESS": "4532-40F SCOTT AV",
+  "ADDRESS": "4515 MCKINLEY AV",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 26,
   "APPLICATIONDATE": "November, 09 2026 00:00:00",
@@ -1739,24 +1739,104 @@
   "APPLICATIONDESCRIPTION": "Remove the existing chain-link fence along one side property line and the existing privacy fence along the opposite side property line. Install new 6-foot-high cedar privacy fencing along both sides of the property."
 }
 {
-  "ADDRESS": "7200 ARSENAL ST",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 07 2026 00:00:00",
-  "ISSUEDATE": "November, 11 2026 00:00:00",
-  "DAYSTOISSUE": 4,
-  "ESTPROJECTCOST": 10000.0000,
-  "APPLICATIONDESCRIPTION": "Replace deck, build new."
+  "ADDRESS": "6231-3 ROSEBURY AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 27 2026 00:00:00",
+  "ISSUEDATE": "December, 11 2026 00:00:00",
+  "DAYSTOISSUE": 14,
+  "ESTPROJECTCOST": 150000.0000,
+  "APPLICATIONDESCRIPTION": "Kitchen remodel"
 }
 {
-  "ADDRESS": "3673 RUSSELL BLVD",
+  "ADDRESS": "5719 ROSA AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 11 2026 00:00:00",
+  "ISSUEDATE": "December, 11 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 25000.0000,
+  "APPLICATIONDESCRIPTION": "Interior Alterations Per Plans"
+}
+{
+  "ADDRESS": "4291 NATURAL BRIDGE AV",
+  "PROJECTTYPE": "New Const.",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 06 2026 00:00:00",
+  "ISSUEDATE": "December, 11 2026 00:00:00",
+  "DAYSTOISSUE": 35,
+  "ESTPROJECTCOST": 75000.0000,
+  "APPLICATIONDESCRIPTION": "Install a pre-engineered metal building on open lot."
+}
+{
+  "ADDRESS": "4247 S GRAND BLVD",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 11 2026 00:00:00",
+  "ISSUEDATE": "December, 11 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 3000.0000,
+  "APPLICATIONDESCRIPTION": "INT & EXT ALT"
+}
+{
+  "ADDRESS": "3250 HAMPTON AV",
+  "PROJECTTYPE": "New Const.",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 10 2026 00:00:00",
+  "ISSUEDATE": "December, 11 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 15000.0000,
+  "APPLICATIONDESCRIPTION": "Install Two Commercial Stair Lifts According to manufactuers Specifications"
+}
+{
+  "ADDRESS": "3001 LEMP AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 11 2026 00:00:00",
+  "DAYSTOISSUE": 9,
+  "ESTPROJECTCOST": 4000.0000,
+  "APPLICATIONDESCRIPTION": "Demoing full bathroom currently situated in kitchen space (no load bearing walls) and turning hallway closet into half bath."
+}
+{
+  "ADDRESS": "2401-5 S 9TH ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 11 2026 00:00:00",
+  "ISSUEDATE": "December, 11 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 25000.0000,
+  "APPLICATIONDESCRIPTION": "Repair & reconstruct existing damaged brick parapets and engaged columns (BP-3040-26)"
+}
+{
+  "ADDRESS": "1529 TAMM AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 10 2026 00:00:00",
+  "ISSUEDATE": "December, 11 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 26000.0000,
+  "APPLICATIONDESCRIPTION": "Foundation Settlement Repair (Piering)"
+}
+{
+  "ADDRESS": "1002 HI POINTE PL",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 24 2026 00:00:00",
+  "ISSUEDATE": "December, 11 2026 00:00:00",
+  "DAYSTOISSUE": 17,
+  "ESTPROJECTCOST": 150000.0000,
+  "APPLICATIONDESCRIPTION": "RENOVATION TO CONVERT TO SINGLE-FAMILY DWELLING <:ADD NEW BEDROOMS AND BATHROOM<:UPDATE EXISTING KITCHEN AND BATH."
+}
+{
+  "ADDRESS": "1 CHECKERBOARD SQUARE",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "October, 29 2026 00:00:00",
-  "ISSUEDATE": "November, 11 2026 00:00:00",
-  "DAYSTOISSUE": 13,
-  "ESTPROJECTCOST": 8000.0000,
-  "APPLICATIONDESCRIPTION": "Repair/replace current balcony"
+  "STRUCTURETYPE": 35,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 11 2026 00:00:00",
+  "DAYSTOISSUE": 3,
+  "ESTPROJECTCOST": 2400.0000,
+  "APPLICATIONDESCRIPTION": "Demo 2 Door Holders, 1 Smoke Detector, 5 Horn Strobes & 1 Strobe.  Install 5 Horn Strobes and 1 Strobe to Accommodate the New Floor Plan on the 15th Floor."
 }
 {
   "ADDRESS": "5709 WALSH ST",
