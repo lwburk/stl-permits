@@ -1389,14 +1389,134 @@
   "APPLICATIONDESCRIPTION": "Installation of a 2'' thick HDU post and panel sign"
 }
 {
-  "ADDRESS": "3924 PARKER AV",
+  "ADDRESS": "9 KINGSBURY PL",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 23,
-  "APPLICATIONDATE": "November, 11 2026 00:00:00",
-  "ISSUEDATE": "November, 15 2026 00:00:00",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 7,
+  "ESTPROJECTCOST": 0.0000,
+  "APPLICATIONDESCRIPTION": "Holiday Celebration"
+}
+{
+  "ADDRESS": "700-18 S 7TH ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 14 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 26000.0000,
+  "APPLICATIONDESCRIPTION": "Purchase, deliver, and install approximately 370' of 48\" 3-rail Montage steel fence to enclose parking lot along 7th Street, Cerre St.   This includes  54' up side street off Cerre St.  Includes two  48-60\" pedestrian openings along Cerra St and an approximately 22' vehicle opening at the curb cut out along South Broadway.    All post to be set in concrete piers.   All debris to be removed and hauled away."
+}
+{
+  "ADDRESS": "6626 FYLER AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 15 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 14000.0000,
+  "APPLICATIONDESCRIPTION": "Remove and replace asphalt shingles on roof.  Remove asphalt shingles from dormer walls and replace with vinyl siding."
+}
+{
+  "ADDRESS": "6605 LINDENWOOD PL",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 14 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 8000.0000,
+  "APPLICATIONDESCRIPTION": "Foundation repair - installing 2 helical piers to the front porch"
+}
+{
+  "ADDRESS": "6255 WATERMAN BLVD",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 24,
+  "APPLICATIONDATE": "November, 19 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 26,
+  "ESTPROJECTCOST": 119000.0000,
+  "APPLICATIONDESCRIPTION": "INGROUND SWIMMING POOL"
+}
+{
+  "ADDRESS": "5772 DEGIVERVILLE AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "December, 15 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 1000.0000,
+  "APPLICATIONDESCRIPTION": "ADDENDUM TO PERMIT BP-3104-26"
+}
+{
+  "ADDRESS": "5733 MILENTZ AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 14 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 29000.0000,
+  "APPLICATIONDESCRIPTION": "Replacement of garage roof structure"
+}
+{
+  "ADDRESS": "455-83 LAKE AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 13,
+  "ESTPROJECTCOST": 3209000.0000,
+  "APPLICATIONDESCRIPTION": "The school's campus was heavily impacted by the F3 tornado that swept through St. Louis is May of 2025. Over 70% of the school's canopy was lost. The impacts to campus resulted in modifications to the outdoor spaces and considerations for increasing shade coverage. The outdoor space project touches almost every square foot of space outside the school's building footprint including play structures and play areas, learning pavilion, expanded classroom deck on the roof, and outdoor learning environments."
+}
+{
+  "ADDRESS": "3931 JUNIATA ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "December, 10 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 5,
+  "ESTPROJECTCOST": 56000.0000,
+  "APPLICATIONDESCRIPTION": "Construct new screened in porch"
+}
+{
+  "ADDRESS": "3753 MARINE AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "November, 17 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 28,
+  "ESTPROJECTCOST": 25000.0000,
+  "APPLICATIONDESCRIPTION": "Light renovations, new drywall, new LVP Flooring,"
+}
+{
+  "ADDRESS": "3666 BELLERIVE BLVD",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 36,
+  "APPLICATIONDATE": "December, 15 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 4000.0000,
+  "APPLICATIONDESCRIPTION": "BUILD NEW DECK FOR ADJ"
+}
+{
+  "ADDRESS": "1900 SENATE ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 15 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 5000.0000,
+  "APPLICATIONDESCRIPTION": "INT . FOOTING IN BASEMENT (ADDENDUM TO PERMIT BP-1788-26)"
+}
+{
+  "ADDRESS": "1724 VERONICA AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 22,
+  "APPLICATIONDATE": "December, 11 2026 00:00:00",
+  "ISSUEDATE": "December, 15 2026 00:00:00",
   "DAYSTOISSUE": 4,
-  "ESTPROJECTCOST": 13000.0000,
-  "APPLICATIONDESCRIPTION": "2 car carport"
+  "ESTPROJECTCOST": 6000.0000,
+  "APPLICATIONDESCRIPTION": "Remove existing fence and install 82' of 6' tall cedar privacy fence in the backyard."
 }
 {
   "ADDRESS": "9932 PARKWAY DR",
