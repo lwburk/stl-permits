@@ -749,144 +749,84 @@
   "APPLICATIONDESCRIPTION": "INT/EXT REPAIRS"
 }
 {
-  "ADDRESS": "6941 DALE AV",
+  "ADDRESS": "951 DOVER PL",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 10 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 9,
-  "ESTPROJECTCOST": 34000.0000,
-  "APPLICATIONDESCRIPTION": "Add second bathroom on second floor, update existing bathroom fixtures, add powder room on main level"
+  "APPLICATIONDATE": "December, 14 2026 00:00:00",
+  "ISSUEDATE": "December, 18 2026 00:00:00",
+  "DAYSTOISSUE": 4,
+  "ESTPROJECTCOST": 40000.0000,
+  "APPLICATIONDESCRIPTION": "Plumbing: Update cast iron stacks in basement, update kitchen and bathroom plumbing, plumbing fixtures<:Electrical: Update electrical panel, electrical to code updates throughout<:Construction:  Update floors, paint, fixtures, new roof, gutters and downspouts"
 }
 {
-  "ADDRESS": "5958 BISHOPS PL",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 10 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 9,
-  "ESTPROJECTCOST": 48000.0000,
-  "APPLICATIONDESCRIPTION": "The project consists of updating finishes in the sunroom, including installing wood sleepers onto an existing concrete floor to raise the finish floor to be flush with flooring in the adjacent rooms, adding new hardwood flooring, and replacing existing windows. Replace an existing attic stair/ladder in the garage with a new attic stair/ladder system."
-}
-{
-  "ADDRESS": "5679 OLEATHA AV",
+  "ADDRESS": "700-22 WASHINGTON AV",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "September, 17 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 63,
-  "ESTPROJECTCOST": 10000.0000,
-  "APPLICATIONDESCRIPTION": "Solar panel and backup batter for home"
+  "STRUCTURETYPE": 26,
+  "APPLICATIONDATE": "December, 15 2026 00:00:00",
+  "ISSUEDATE": "December, 18 2026 00:00:00",
+  "DAYSTOISSUE": 3,
+  "ESTPROJECTCOST": 28000.0000,
+  "APPLICATIONDESCRIPTION": "Install new Dry Pipe Sprinkler System utilizing the existing dry pipe valve located in the basement and riser on the first floor as the connection point"
 }
 {
-  "ADDRESS": "5231 DAGGETT AV",
-  "PROJECTTYPE": "New Const.",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 05 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 45,
-  "ESTPROJECTCOST": 200000.0000,
-  "APPLICATIONDESCRIPTION": "New construction"
-}
-{
-  "ADDRESS": "5001-5 DEWEY AV",
+  "ADDRESS": "5015 LINDELL BLVD",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 19 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 27000.0000,
-  "APPLICATIONDESCRIPTION": "Interior Alterations Per Plans"
+  "APPLICATIONDATE": "October, 29 2026 00:00:00",
+  "ISSUEDATE": "December, 18 2026 00:00:00",
+  "DAYSTOISSUE": 50,
+  "ESTPROJECTCOST": 120000.0000,
+  "APPLICATIONDESCRIPTION": "Original Request:  <:<:This project contains several items.  1. Essential and urgent:  Attic framing and roof replacement with necessary additional structural support,  preserving the existing roof profile, color and historical characters.  A section of the current roof is caving in and may not survive the coming winter. We would like to complete the building envelop before Christmas.   2.  Expansion of the 2nd floor bedroom floor  3. expansion of a powder room into a full bathroom by adding a shower  4. Removal of a non-load bearing decorative glass wall.   Related work out of this project scope and will be submitted separately soon:  electric, plumbing and driveway expansion to accomodate construction vehicles and equipments access<:<:11/09 Revision<:<:No change to the architecture. Minor adjustment of a few beams'  specifications reflected in the revision file loaded.  Also adding the calculations as reference."
 }
 {
-  "ADDRESS": "4810 FOUNTAIN AV",
+  "ADDRESS": "4940 NEOSHO ST",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 18 2026 00:00:00",
+  "ISSUEDATE": "December, 18 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 40000.0000,
+  "APPLICATIONDESCRIPTION": "INTERIOR ALTERATIONS"
+}
+{
+  "ADDRESS": "4677-9 MCREE AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 35,
+  "APPLICATIONDATE": "December, 14 2026 00:00:00",
+  "ISSUEDATE": "December, 18 2026 00:00:00",
+  "DAYSTOISSUE": 4,
+  "ESTPROJECTCOST": 10000.0000,
+  "APPLICATIONDESCRIPTION": "Replace existing Fire Alarm Panel and devices."
+}
+{
+  "ADDRESS": "4616 OREGON AV",
+  "PROJECTTYPE": "Alteration",
+  "STRUCTURETYPE": 34,
+  "APPLICATIONDATE": "December, 18 2026 00:00:00",
+  "ISSUEDATE": "December, 18 2026 00:00:00",
+  "DAYSTOISSUE": 0,
+  "ESTPROJECTCOST": 5000.0000,
+  "APPLICATIONDESCRIPTION": "INTERIOR DEMO"
+}
+{
+  "ADDRESS": "4300-16 DUNCAN AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 26,
+  "APPLICATIONDATE": "December, 14 2026 00:00:00",
+  "ISSUEDATE": "December, 18 2026 00:00:00",
+  "DAYSTOISSUE": 4,
+  "ESTPROJECTCOST": 4000.0000,
+  "APPLICATIONDESCRIPTION": "Fire Sprinkler System Modifications"
+}
+{
+  "ADDRESS": "2232 OSAGE ST",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 19 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
+  "APPLICATIONDATE": "December, 18 2026 00:00:00",
+  "ISSUEDATE": "December, 18 2026 00:00:00",
   "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 20000.0000,
-  "APPLICATIONDESCRIPTION": "REPLACE DECK"
-}
-{
-  "ADDRESS": "4107-33 S GRAND BLVD",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 19 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 100000.0000,
-  "APPLICATIONDESCRIPTION": "INT/EXT (TEAR OFF ROOF & INSTALL VAPOR BARRIER)"
-}
-{
-  "ADDRESS": "4059 CONNECTICUT ST",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 16 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 3,
-  "ESTPROJECTCOST": 10000.0000,
-  "APPLICATIONDESCRIPTION": "Replace existing fence with new wood fence"
-}
-{
-  "ADDRESS": "3720 N KINGSHIGHWAY BLVD",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 28,
-  "APPLICATIONDATE": "November, 03 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 16,
-  "ESTPROJECTCOST": 9000.0000,
-  "APPLICATIONDESCRIPTION": "installing new channel letter sign using existing electrical access to connect the new signs."
-}
-{
-  "ADDRESS": "3665 FILLMORE ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 19 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 120000.0000,
-  "APPLICATIONDESCRIPTION": "2ND FLOOR RENOVATION"
-}
-{
-  "ADDRESS": "3438 MICHIGAN AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 19 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 95000.0000,
-  "APPLICATIONDESCRIPTION": "INT/ EXT RENOVATION ADDITION"
-}
-{
-  "ADDRESS": "2505 ST LOUIS AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 26,
-  "APPLICATIONDATE": "September, 10 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 70,
-  "ESTPROJECTCOST": 82000.0000,
-  "APPLICATIONDESCRIPTION": "INSTALL FIRE SPRINKLER SYSTEM"
-}
-{
-  "ADDRESS": "2503-607 N JEFFERSON AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 26,
-  "APPLICATIONDATE": "November, 16 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 3,
-  "ESTPROJECTCOST": 13000.0000,
-  "APPLICATIONDESCRIPTION": "Boyer Fire to install an addition to an existing fire sprinkler system for the new mezzanine located in the Sensient Colors building. The new mezzanine piping and sprinklers will be supplied from the piping serving the existing mezzanine, located adjacent to the new mezzanine. Any sprinklers located under tanks will be supplied with head guards. Due to the new mezzanine being supplied with the similar pipe sizes and sprinkler types and the hazard is the same as the existing mezzanine, no hydraulic calculations are required."
-}
-{
-  "ADDRESS": "2208-10 PORTIS AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 09 2026 00:00:00",
-  "ISSUEDATE": "November, 19 2026 00:00:00",
-  "DAYSTOISSUE": 10,
-  "ESTPROJECTCOST": 10000.0000,
-  "APPLICATIONDESCRIPTION": "Replace rotten beam on the front porch"
+  "ESTPROJECTCOST": 3000.0000,
+  "APPLICATIONDESCRIPTION": "Construct Rear Deck Per Plans"
 }
 {
   "ADDRESS": "5850-8 DELMAR BLVD",
