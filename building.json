@@ -239,254 +239,44 @@
   "APPLICATIONDESCRIPTION": "INT ALT UNIT 609"
 }
 {
-  "ADDRESS": "5117 WASHINGTON PL",
+  "ADDRESS": "6300 KNOX INDUSTRIAL DR",
   "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 18 2026 00:00:00",
-  "ISSUEDATE": "November, 25 2026 00:00:00",
-  "DAYSTOISSUE": 7,
-  "ESTPROJECTCOST": 4000.0000,
-  "APPLICATIONDESCRIPTION": "Installing wood fence"
+  "STRUCTURETYPE": 28,
+  "APPLICATIONDATE": "December, 10 2026 00:00:00",
+  "ISSUEDATE": "December, 24 2026 00:00:00",
+  "DAYSTOISSUE": 14,
+  "ESTPROJECTCOST": 6000.0000,
+  "APPLICATIONDESCRIPTION": "Recover and remove parts of existing awnings. Build Right End Fixed Valance for Front Traditional Center section & scrap right end frame section.  Front <:converts to 3 or more total posts installed to concrete <:on inside of railing."
 }
 {
-  "ADDRESS": "4759 ALMA AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 18 2026 00:00:00",
-  "ISSUEDATE": "November, 25 2026 00:00:00",
-  "DAYSTOISSUE": 7,
-  "ESTPROJECTCOST": 4000.0000,
-  "APPLICATIONDESCRIPTION": "Installing 50 LF of 4'H Galvanized Chain Link."
-}
-{
-  "ADDRESS": "3431 MERAMEC ST",
+  "ADDRESS": "5415 WILSON AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 16 2026 00:00:00",
-  "ISSUEDATE": "November, 25 2026 00:00:00",
-  "DAYSTOISSUE": 9,
-  "ESTPROJECTCOST": 46000.0000,
-  "APPLICATIONDESCRIPTION": "Install a new restroom and show."
+  "APPLICATIONDATE": "December, 09 2026 00:00:00",
+  "ISSUEDATE": "December, 23 2026 00:00:00",
+  "DAYSTOISSUE": 14,
+  "ESTPROJECTCOST": 180000.0000,
+  "APPLICATIONDESCRIPTION": "DEMOLITION OF EXISTING ROOF AND SELECTIVE LEVEL ONE INTERIOR WALLS FOR A NEW SECOND-STORY ADDITION WITH ONE BEDROOM, ONE BATHROOM, AND STAIR."
 }
 {
-  "ADDRESS": "2747 SHENANDOAH AV",
+  "ADDRESS": "3926 POTOMAC ST",
   "PROJECTTYPE": "Addition",
   "STRUCTURETYPE": 23,
-  "APPLICATIONDATE": "November, 17 2026 00:00:00",
-  "ISSUEDATE": "November, 25 2026 00:00:00",
-  "DAYSTOISSUE": 8,
+  "APPLICATIONDATE": "December, 22 2026 00:00:00",
+  "ISSUEDATE": "December, 23 2026 00:00:00",
+  "DAYSTOISSUE": 1,
   "ESTPROJECTCOST": 13000.0000,
   "APPLICATIONDESCRIPTION": "2 car carport"
 }
 {
-  "ADDRESS": "2520-44 N GRAND BLVD",
+  "ADDRESS": "3500 GREER AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 10 2026 00:00:00",
-  "ISSUEDATE": "November, 25 2026 00:00:00",
-  "DAYSTOISSUE": 15,
-  "ESTPROJECTCOST": 100000.0000,
-  "APPLICATIONDESCRIPTION": "CODE BLUE PROJECT Interior and exterior renovations including windows, doors, interior partitions, painting, plumbing fixtures, new HVAC system and electrical work."
-}
-{
-  "ADDRESS": "1024 LOUGHBOROUGH AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 28,
-  "APPLICATIONDATE": "November, 12 2026 00:00:00",
-  "ISSUEDATE": "November, 25 2026 00:00:00",
-  "DAYSTOISSUE": 13,
-  "ESTPROJECTCOST": 956.5000,
-  "APPLICATIONDESCRIPTION": "One illuminated wall sign on the exterior storefront elevation."
-}
-{
-  "ADDRESS": "7810 IVORY AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 19 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 5,
-  "ESTPROJECTCOST": 5000.0000,
-  "APPLICATIONDESCRIPTION": "Install 61 LF of 6-ft-tall treated wood privacy fence with 1 × 6 pickets and four core drills along the front fence line. Install one 6-ft-high × 10-ft-wide single wood gate within the new fence. No structural change."
-}
-{
-  "ADDRESS": "7015 BRUNO AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 08 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 16,
-  "ESTPROJECTCOST": 5000.0000,
-  "APPLICATIONDESCRIPTION": "Demo and reconstruct front porch roof"
-}
-{
-  "ADDRESS": "5747 GRESHAM ST",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 24 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
+  "APPLICATIONDATE": "December, 23 2026 00:00:00",
+  "ISSUEDATE": "December, 23 2026 00:00:00",
   "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 23000.0000,
-  "APPLICATIONDESCRIPTION": "Installing a roof mounted 7.480kW solar system"
-}
-{
-  "ADDRESS": "5221-3 BISCHOFF AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 15 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 9,
-  "ESTPROJECTCOST": 150000.0000,
-  "APPLICATIONDESCRIPTION": "Interior gut rehabilitation of existing 1.5-story frame single-family residence (built 1921), approx 1,400 sq ft, front residence only: new interior framing and partitions, structural beam/post work per structural engineer's design, new basement stair, chimney removal with roof infill, window/door openings per plans. Work per architectural plans by Raymond Bucher, dated 11/11/2026."
-}
-{
-  "ADDRESS": "5217-9 ALASKA AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 18 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 6,
-  "ESTPROJECTCOST": 29000.0000,
-  "APPLICATIONDESCRIPTION": "both rear decks are to be removed and replaced. Supports will are to be upgraded to 6x6 post and 2x10 structural framing"
-}
-{
-  "ADDRESS": "4472-4 SHAW AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 18 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 37,
-  "ESTPROJECTCOST": 11000.0000,
-  "APPLICATIONDESCRIPTION": "non visible - roof solar mount project"
-}
-{
-  "ADDRESS": "4222 FOLSOM AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 24 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 16000.0000,
-  "APPLICATIONDESCRIPTION": "14x12 Deck"
-}
-{
-  "ADDRESS": "4205-17 FOREST PARK AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 28,
-  "APPLICATIONDATE": "November, 10 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 14,
-  "ESTPROJECTCOST": 2000.0000,
-  "APPLICATIONDESCRIPTION": "Changing Acrylic Sign Face and Vinyl Lettering on Existing Monument"
-}
-{
-  "ADDRESS": "3895 HOLLY HILLS AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 23 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 0.0000,
-  "APPLICATIONDESCRIPTION": "Addendum to permit #AB582400 (east property fence at driveway)"
-}
-{
-  "ADDRESS": "3631 N TAYLOR AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 24 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 3000.0000,
-  "APPLICATIONDESCRIPTION": "Install New Roof for Front Porch Per Plans"
-}
-{
-  "ADDRESS": "3624-6 ARSENAL ST",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 24 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 20000.0000,
-  "APPLICATIONDESCRIPTION": "RELACE REAR WOOD DECK"
-}
-{
-  "ADDRESS": "3255 MORGAN FORD RD",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 23 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 16000.0000,
-  "APPLICATIONDESCRIPTION": "Crawlspace Structural repair (Intellijacks)"
-}
-{
-  "ADDRESS": "2849 ACCOMAC ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 24 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 80000.0000,
-  "APPLICATIONDESCRIPTION": "INT RENOVATION"
-}
-{
-  "ADDRESS": "2706 ANN AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 24 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 8000.0000,
-  "APPLICATIONDESCRIPTION": "REPLACE DECK"
-}
-{
-  "ADDRESS": "2004 HEREFORD ST",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 24 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 20000.0000,
-  "APPLICATIONDESCRIPTION": "INSTALL METAL FENCE"
-}
-{
-  "ADDRESS": "200-20 N BROADWAY",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 35,
-  "APPLICATIONDATE": "October, 21 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 34,
-  "ESTPROJECTCOST": 28000.0000,
-  "APPLICATIONDESCRIPTION": "Tenant finish build out.  Alteration to existing system on 19th and 20th Floors at MRHFM."
-}
-{
-  "ADDRESS": "1921 ALLEN AV",
-  "PROJECTTYPE": "New Const.",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 14 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 10,
-  "ESTPROJECTCOST": 25000.0000,
-  "APPLICATIONDESCRIPTION": "building a dwelling unit on top of current existing garage"
-}
-{
-  "ADDRESS": "1601-15 OHIO AV",
-  "PROJECTTYPE": "New Const.",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "July, 07 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 140,
-  "ESTPROJECTCOST": 115000.0000,
-  "APPLICATIONDESCRIPTION": "Interior Demolition Only"
-}
-{
-  "ADDRESS": "1028-30 CHILDRESS AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "November, 24 2026 00:00:00",
-  "ISSUEDATE": "November, 24 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 75000.0000,
-  "APPLICATIONDESCRIPTION": "rebuild the front porch"
+  "ESTPROJECTCOST": 120000.0000,
+  "APPLICATIONDESCRIPTION": "Interior Alterations"
 }
 {
   "ADDRESS": "5420 EICHELBERGER ST",
