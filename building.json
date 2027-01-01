@@ -389,16 +389,6 @@
   "APPLICATIONDESCRIPTION": "Plumbing: Update cast iron stacks in basement, update kitchen and bathroom plumbing, plumbing fixtures<:Electrical: Update electrical panel, electrical to code updates throughout<:Construction:  Update floors, paint, fixtures, new roof, gutters and downspouts"
 }
 {
-  "ADDRESS": "700-22 WASHINGTON AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 26,
-  "APPLICATIONDATE": "December, 15 2026 00:00:00",
-  "ISSUEDATE": "December, 18 2026 00:00:00",
-  "DAYSTOISSUE": 3,
-  "ESTPROJECTCOST": 28000.0000,
-  "APPLICATIONDESCRIPTION": "Install new Dry Pipe Sprinkler System utilizing the existing dry pipe valve located in the basement and riser on the first floor as the connection point"
-}
-{
   "ADDRESS": "5015 LINDELL BLVD",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
@@ -407,6 +397,16 @@
   "DAYSTOISSUE": 50,
   "ESTPROJECTCOST": 120000.0000,
   "APPLICATIONDESCRIPTION": "Original Request:  <:<:This project contains several items.  1. Essential and urgent:  Attic framing and roof replacement with necessary additional structural support,  preserving the existing roof profile, color and historical characters.  A section of the current roof is caving in and may not survive the coming winter. We would like to complete the building envelop before Christmas.   2.  Expansion of the 2nd floor bedroom floor  3. expansion of a powder room into a full bathroom by adding a shower  4. Removal of a non-load bearing decorative glass wall.   Related work out of this project scope and will be submitted separately soon:  electric, plumbing and driveway expansion to accomodate construction vehicles and equipments access<:<:11/09 Revision<:<:No change to the architecture. Minor adjustment of a few beams'  specifications reflected in the revision file loaded.  Also adding the calculations as reference."
+}
+{
+  "ADDRESS": "501-15 N 7TH ST",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 26,
+  "APPLICATIONDATE": "December, 15 2026 00:00:00",
+  "ISSUEDATE": "December, 18 2026 00:00:00",
+  "DAYSTOISSUE": 3,
+  "ESTPROJECTCOST": 28000.0000,
+  "APPLICATIONDESCRIPTION": "Install new Dry Pipe Sprinkler System utilizing the existing dry pipe valve located in the basement and riser on the first floor as the connection point"
 }
 {
   "ADDRESS": "4940 NEOSHO ST",
@@ -529,7 +529,7 @@
   "APPLICATIONDESCRIPTION": "Building aTent"
 }
 {
-  "ADDRESS": "701-27 MARKET ST",
+  "ADDRESS": "700-30 CHESTNUT ST",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
   "APPLICATIONDATE": "October, 22 2026 00:00:00",
@@ -859,16 +859,6 @@
   "APPLICATIONDESCRIPTION": "I hope to complete construction on a garage. Concrete slab foundation and CMU walls exist. This permit is to add a roof, windows man doors and a garage door."
 }
 {
-  "ADDRESS": "819 CHECKERBOARD SQUARE",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 35,
-  "APPLICATIONDATE": "December, 08 2026 00:00:00",
-  "ISSUEDATE": "December, 11 2026 00:00:00",
-  "DAYSTOISSUE": 3,
-  "ESTPROJECTCOST": 2400.0000,
-  "APPLICATIONDESCRIPTION": "Demo 2 Door Holders, 1 Smoke Detector, 5 Horn Strobes & 1 Strobe.  Install 5 Horn Strobes and 1 Strobe to Accommodate the New Floor Plan on the 15th Floor."
-}
-{
   "ADDRESS": "6231-3 ROSEBURY AV",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
@@ -909,7 +899,7 @@
   "APPLICATIONDESCRIPTION": "INT & EXT ALT"
 }
 {
-  "ADDRESS": "3250-70 HAMPTON AV",
+  "ADDRESS": "3250 HAMPTON AV",
   "PROJECTTYPE": "New Const.",
   "STRUCTURETYPE": 34,
   "APPLICATIONDATE": "December, 10 2026 00:00:00",
@@ -957,6 +947,16 @@
   "DAYSTOISSUE": 17,
   "ESTPROJECTCOST": 150000.0000,
   "APPLICATIONDESCRIPTION": "RENOVATION TO CONVERT TO SINGLE-FAMILY DWELLING <:ADD NEW BEDROOMS AND BATHROOM<:UPDATE EXISTING KITCHEN AND BATH."
+}
+{
+  "ADDRESS": "1 CHECKERBOARD SQUARE",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 35,
+  "APPLICATIONDATE": "December, 08 2026 00:00:00",
+  "ISSUEDATE": "December, 11 2026 00:00:00",
+  "DAYSTOISSUE": 3,
+  "ESTPROJECTCOST": 2400.0000,
+  "APPLICATIONDESCRIPTION": "Demo 2 Door Holders, 1 Smoke Detector, 5 Horn Strobes & 1 Strobe.  Install 5 Horn Strobes and 1 Strobe to Accommodate the New Floor Plan on the 15th Floor."
 }
 {
   "ADDRESS": "5709 WALSH ST",
@@ -1209,7 +1209,7 @@
   "APPLICATIONDESCRIPTION": "installing chiller on roof of building"
 }
 {
-  "ADDRESS": "4903 GOODFELLOW BLVD",
+  "ADDRESS": "4969 GOODFELLOW BLVD",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
   "APPLICATIONDATE": "September, 08 2026 00:00:00",
@@ -1239,7 +1239,7 @@
   "APPLICATIONDESCRIPTION": "Upper Roof Replacement: Approximately 23,570 sf: Remove existing curb, wall, and sheet metal flashings; scarify the existing modified bitumen roof membrane at 10-foot intervals. Install new white 115-mil fleeceback TPO membrane, fully adhered over the existing roof using low-rise insulation adhesive in accordance with manufacturer warranty requirements.<:<:Low Roof Replacement:  Approximately 2,930 sf:   Remove existing EPDM membrane in two low roof sections and install tapered insulation and coverboard over existing modified bitumen roofing to improve drainage and eliminate ponding. Includes new flashing, termination bars, counterflashing, parapet caps, and drip edge. Complete turnkey installation includes permits, debris removal, inspections, a 20-year manufacturer system warranty, and a 2-year workmanship warranty."
 }
 {
-  "ADDRESS": "4070-92 BLOW ST",
+  "ADDRESS": "4070 BLOW ST",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
   "APPLICATIONDATE": "December, 08 2026 00:00:00",
@@ -1699,6 +1699,16 @@
   "APPLICATIONDESCRIPTION": "INSTALL RETAINING WALL"
 }
 {
+  "ADDRESS": "500 S EWING AV",
+  "PROJECTTYPE": "Addition",
+  "STRUCTURETYPE": 26,
+  "APPLICATIONDATE": "December, 02 2026 00:00:00",
+  "ISSUEDATE": "December, 03 2026 00:00:00",
+  "DAYSTOISSUE": 1,
+  "ESTPROJECTCOST": 50000.0000,
+  "APPLICATIONDESCRIPTION": "add/relo 136 sprinkler heads"
+}
+{
   "ADDRESS": "4472 PENROSE ST",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
@@ -1737,16 +1747,6 @@
   "DAYSTOISSUE": 36,
   "ESTPROJECTCOST": 20000.0000,
   "APPLICATIONDESCRIPTION": "Includes reframing the interior, as well as constructing front and rear decks."
-}
-{
-  "ADDRESS": "2815 SCOTT AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 26,
-  "APPLICATIONDATE": "December, 02 2026 00:00:00",
-  "ISSUEDATE": "December, 03 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 50000.0000,
-  "APPLICATIONDESCRIPTION": "add/relo 136 sprinkler heads"
 }
 {
   "ADDRESS": "2650 LAFAYETTE AV",
@@ -1849,7 +1849,7 @@
   "APPLICATIONDESCRIPTION": "Install New Fire Sprinkler System per Plans for the new construction"
 }
 {
-  "ADDRESS": "3179-91 S GRAND BLVD",
+  "ADDRESS": "3602-12 CONNECTICUT ST",
   "PROJECTTYPE": "Alteration",
   "STRUCTURETYPE": 34,
   "APPLICATIONDATE": "December, 02 2026 00:00:00",
@@ -1877,174 +1877,4 @@
   "DAYSTOISSUE": 0,
   "ESTPROJECTCOST": 30000.0000,
   "APPLICATIONDESCRIPTION": "ECT/ INT RENOVATIOM"
-}
-{
-  "ADDRESS": "700-22 WASHINGTON AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "October, 19 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 43,
-  "ESTPROJECTCOST": 55000.0000,
-  "APPLICATIONDESCRIPTION": "interior alteration/remodel of existing office space. Work will include new outlets on the 9th floor to support new furniture pods. work on the 11th floor will include construction of several walls to create lobby space outside an existing training room and mail room. work will also be done to add a second door to the training room and new power for some AV equipment.  minor lighting control work and HVAC will be completed. Associated sprinkler work will be submitted as a differed submittal by the fire suppression contractor."
-}
-{
-  "ADDRESS": "6946 BANCROFT AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 30 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 38000.0000,
-  "APPLICATIONDESCRIPTION": "Crawlspace Structural Repair (Intellijacks)"
-}
-{
-  "ADDRESS": "5049 MILENTZ AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 18 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 13,
-  "ESTPROJECTCOST": 18000.0000,
-  "APPLICATIONDESCRIPTION": "Foundation Settlement Repair (Piers & Jacks)"
-}
-{
-  "ADDRESS": "4976 SCHOLLMEYER AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 23,
-  "APPLICATIONDATE": "November, 18 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 13,
-  "ESTPROJECTCOST": 71000.0000,
-  "APPLICATIONDESCRIPTION": "General Contracting of a new 26’x30’ detached garage"
-}
-{
-  "ADDRESS": "4577 HOLLY AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 30 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 22000.0000,
-  "APPLICATIONDESCRIPTION": "Remove existing Spanish tile and underlayment on main dwelling.<:Install new solid OSB roof sheathing and GAF asphalt shingle system.<:Existing roof geometry to remain."
-}
-{
-  "ADDRESS": "4230 LOUISIANA AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 19 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 12,
-  "ESTPROJECTCOST": 60000.0000,
-  "APPLICATIONDESCRIPTION": "3 of the 4 units require smoke remediation and painting only.  The 4th unit (where the fire occurred) will be gutted and left in a safe condition in preparation for the sale of the property \"as is\".  Plumbing that was was stolen by vandals after the property became vacant will be replaced."
-}
-{
-  "ADDRESS": "4146 MIAMI ST",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "December, 01 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 7000.0000,
-  "APPLICATIONDESCRIPTION": "Replace Front Porch Per Plans"
-}
-{
-  "ADDRESS": "4132 POTOMAC ST",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 23,
-  "APPLICATIONDATE": "November, 30 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 150000.0000,
-  "APPLICATIONDESCRIPTION": "New Detached Garage and Carport New Single Story Rear Yard Addition"
-}
-{
-  "ADDRESS": "3927 CHILDRESS AV",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 22,
-  "APPLICATIONDATE": "November, 30 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 2888.3500,
-  "APPLICATIONDESCRIPTION": "Installing 3 Lf of Wood fence and 1 LF of 42\" H Chain Link"
-}
-{
-  "ADDRESS": "3416 UTAH ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 24 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 7,
-  "ESTPROJECTCOST": 85000.0000,
-  "APPLICATIONDESCRIPTION": "Convert two family residence to single family"
-}
-{
-  "ADDRESS": "2719 WINNEBAGO ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 19 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 12,
-  "ESTPROJECTCOST": 65000.0000,
-  "APPLICATIONDESCRIPTION": "INT/ EXT ALT - REVISIONS  NEEDED"
-}
-{
-  "ADDRESS": "210 WOODBOURNE DR",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "May, 16 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 199,
-  "ESTPROJECTCOST": 16000.0000,
-  "APPLICATIONDESCRIPTION": "*Revised to remove solid roof - now designed as open air pergola<:<:Construct a new open-air wood pergola in the backyard, adjacent to the existing attached garage. The pergola will be used as a patio and outdoor living shade structure. It will consist of wood posts, beams, rafters, and open overhead framing. The structure will not include enclosed walls, a solid roof, vehicle storage, plumbing, or electrical work."
-}
-{
-  "ADDRESS": "1827 S COMPTON AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 18 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 13,
-  "ESTPROJECTCOST": 30000.0000,
-  "APPLICATIONDESCRIPTION": "Updating interior repair damage"
-}
-{
-  "ADDRESS": "1514-26 HODIAMONT AV",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 20,
-  "APPLICATIONDATE": "February, 06 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 298,
-  "ESTPROJECTCOST": 1500.0000,
-  "APPLICATIONDESCRIPTION": "INT ALT - (KITCHEN) PER PLANS"
-}
-{
-  "ADDRESS": "1450 BROCK ST",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 36,
-  "APPLICATIONDATE": "December, 01 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 23000.0000,
-  "APPLICATIONDESCRIPTION": "Remove existing and build new deck on rear of home"
-}
-{
-  "ADDRESS": "1424-530 DR MARTIN LUTHER KING DR",
-  "PROJECTTYPE": "Addition",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "November, 30 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 1,
-  "ESTPROJECTCOST": 0.0000,
-  "APPLICATIONDESCRIPTION": "40'x120' tent installed"
-}
-{
-  "ADDRESS": "1010 BITTNER ST",
-  "PROJECTTYPE": "Alteration",
-  "STRUCTURETYPE": 34,
-  "APPLICATIONDATE": "December, 01 2026 00:00:00",
-  "ISSUEDATE": "December, 01 2026 00:00:00",
-  "DAYSTOISSUE": 0,
-  "ESTPROJECTCOST": 40000.0000,
-  "APPLICATIONDESCRIPTION": "INT/EXT ALTS"
 }
